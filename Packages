@@ -1,29 +1,37 @@
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.1.3
+Version: 1.1.4
 Architecture: iphoneos-arm64
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
 Maintainer: 26Home Icons
 Author: 26Home Icons
-Installed-Size: 100
+Installed-Size: 125
 Description: Fetch missing 26Home SolidGlass icons from the App Store
- Adds a separate 26Home Icons page with one button, Fetch Missing Icons (Online).
+ Adds a separate 26Home Icons page with a Fetch Missing Icons (Online) button and options to manage the fetched icons: Disable All Fetched Icons, Disable Selected Fetched Icons, Enable All Fetched Icons and Delete Fetched Icons.
  It finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250).
- Clear and Tinted icons use the new 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
- It needs 26Home 1.1.7. It clears the 26Home icon cache after each fetch. No MobileSubstrate dylib and no hooks.
+ Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
+ The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It needs 26Home 1.1.7. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
 Homepage: https://26home-icons-23lacw.freebuff.site/
 Icon: https://twea.k.vu/icons/com.ios26iconpack.26homefetcher.png
 Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.1.3_iphoneos-arm64.deb
-Size: 26852
-MD5sum: bd9627bf888c6580a37b5ae248046c2b
-SHA1: fd2b74443785671163e6e5f5a79b2409278a964b
-SHA256: 1a725f227834d8a9dd45eda706f5923fd30640d79dd49c2bf855522f22eee37e
-Changelog: Version 1.1.3 (22 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.1.4_iphoneos-arm64.deb
+Size: 41062
+MD5sum: 94db948e0671179606a79d755716f7f3
+SHA1: 990ac1253d672e13c242dc8295b776d67f3d847c
+SHA256: 57eb14b54a164cc0cd5ccaca87fadb9523bb62985f7d0b1d5d5b475a8578d7b1
+Changelog: Version 1.1.4 (22 Dec 2026)
+ - New Fetched Icons options on the 26Home Icons page: Disable All Fetched Icons, Disable Selected Fetched Icons (pick from a list), Enable All Fetched Icons and Delete Fetched Icons.
+ - The tweak now remembers which icon files it added (manifest at /var/mobile/Library/26HomeIcons/manifest.tsv). Disable moves only those files to /var/mobile/Library/26HomeIcons/Disabled. Enable moves them back. Delete removes them for good. Stock pack icons and custom icons are never touched.
+ - Icons fetched by 1.1.2 or 1.1.3 are found by their newer time stamp, so they can be disabled or deleted too.
+ - Disabled icons are skipped by Fetch until you enable them again.
+ - Same icon renderer as 1.1.2 and 1.1.3.
+ .
+ **1.1.3** (22 Dec 2026)
+ .
  - New download home: the 26Home repo at twea.k.vu. Add the repo in Sileo, Zebra or Cydia with the buttons on the guide page.
  - Sileo, Zebra and Cydia package pages now show full package info, how to use it and the full changelog (1.0.0 to 1.1.3).
  - Same icon renderer as 1.1.2. This is a version bump so the package managers see the new build.
@@ -71,30 +79,38 @@ Changelog: Version 1.1.3 (22 Dec 2026)
 
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.1.3
+Version: 1.1.4
 Architecture: iphoneos-arm
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
 Maintainer: 26Home Icons
 Author: 26Home Icons
-Installed-Size: 100
+Installed-Size: 125
 Description: Fetch missing 26Home SolidGlass icons from the App Store
- Adds a separate 26Home Icons page with one button, Fetch Missing Icons (Online).
+ Adds a separate 26Home Icons page with a Fetch Missing Icons (Online) button and options to manage the fetched icons: Disable All Fetched Icons, Disable Selected Fetched Icons, Enable All Fetched Icons and Delete Fetched Icons.
  It finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250).
- Clear and Tinted icons use the new 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
- It needs 26Home 1.1.7. It clears the 26Home icon cache after each fetch. No MobileSubstrate dylib and no hooks.
+ Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
+ The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It needs 26Home 1.1.7. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
 Homepage: https://26home-icons-23lacw.freebuff.site/
 Icon: https://twea.k.vu/icons/com.ios26iconpack.26homefetcher.png
 Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.1.3_iphoneos-arm.deb
-Size: 26814
-MD5sum: be76a6f5d6f3d9f29bddde2b5e53bd67
-SHA1: 6dad59cf54bc9cc27728dbe42877fbf5ef94bcd7
-SHA256: 92fac2a88b56fca433979901a62d4f7ee2749c8902558c3acb3127dafa50fb25
-Changelog: Version 1.1.3 (22 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.1.4_iphoneos-arm.deb
+Size: 41018
+MD5sum: 17dc116e9b14347be49bfa9183be20f5
+SHA1: 7e88c8c85b87f2e607615b8a962dea6e463b27c3
+SHA256: 7e89a2ccf24af53e5d5f5628076860d33172adbad852f415117e6d8c2d29a752
+Changelog: Version 1.1.4 (22 Dec 2026)
+ - New Fetched Icons options on the 26Home Icons page: Disable All Fetched Icons, Disable Selected Fetched Icons (pick from a list), Enable All Fetched Icons and Delete Fetched Icons.
+ - The tweak now remembers which icon files it added (manifest at /var/mobile/Library/26HomeIcons/manifest.tsv). Disable moves only those files to /var/mobile/Library/26HomeIcons/Disabled. Enable moves them back. Delete removes them for good. Stock pack icons and custom icons are never touched.
+ - Icons fetched by 1.1.2 or 1.1.3 are found by their newer time stamp, so they can be disabled or deleted too.
+ - Disabled icons are skipped by Fetch until you enable them again.
+ - Same icon renderer as 1.1.2 and 1.1.3.
+ .
+ **1.1.3** (22 Dec 2026)
+ .
  - New download home: the 26Home repo at twea.k.vu. Add the repo in Sileo, Zebra or Cydia with the buttons on the guide page.
  - Sileo, Zebra and Cydia package pages now show full package info, how to use it and the full changelog (1.0.0 to 1.1.3).
  - Same icon renderer as 1.1.2. This is a version bump so the package managers see the new build.
