@@ -6,7 +6,7 @@ Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
 Maintainer: 26Home Icons
 Author: 26Home Icons
-Installed-Size: 554
+Installed-Size: 555
 Description: Fetch missing 26Home SolidGlass icons from the App Store
  Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.
  Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15 and later on arm64 and arm64e devices.
@@ -19,10 +19,10 @@ SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
 Filename: debs/26Home-MissingIcons_1.2.0_iphoneos-arm64.deb
-Size: 304352
-MD5sum: 3695860b7594ea7f16d099cdd4624b3e
-SHA1: 48feccb2df41e41467e93c561356618d1ca2b8ee
-SHA256: c1b41913b4798ee58e75e521fa5c7306c1b27cf83476a1fe7c6087c2678f7747
+Size: 307848
+MD5sum: e112d720a1cdc67c56b8f379545c3873
+SHA1: ef750cf234aff9ce322f35a5956144cc3f79328b
+SHA256: cc03d3e3d67b7a2d77da87485fec72cf595fc74cc161b781f407fb2b919f0efe
 Changelog: Version 1.2.0 (22 Dec 2026)
  - New Theme Any App tool: adds 26Home Light, Dark, ClearLight and ClearDark icons for sideloaded apps that are not on the App Store, such as TrollLEDs.
  - Pick an app from a list with search and filters (No 26Home Icon, Sideloaded, All Apps). The list shows each app icon and finds the best icon file in the app bundle; apps that keep their artwork only in Assets.car use the installed app icon instead.
@@ -118,7 +118,7 @@ Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
 Maintainer: 26Home Icons
 Author: 26Home Icons
-Installed-Size: 554
+Installed-Size: 555
 Description: Fetch missing 26Home SolidGlass icons from the App Store
  Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.
  Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15 and later on arm64 and arm64e devices.
@@ -131,10 +131,10 @@ SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
 Filename: debs/26Home-MissingIcons_1.2.0_iphoneos-arm.deb
-Size: 304314
-MD5sum: 8f33d9f9963d5ec8e7ae42eb048963f3
-SHA1: 7321233d5c0d784898b76bc41085e3cde59c61d3
-SHA256: e85f5a25e75fcf38c67038b78152dbbcd59e9cb4781b6977b67c8d0f9503032f
+Size: 307812
+MD5sum: b51f4ab3fc3cdef78aa38c61e46287fc
+SHA1: 035af04483bba6f260f91c71b5c1eddeb9453e75
+SHA256: ed5e9c38f8c4c7093509fe022b1aa23bb274dac42d062ddc8dbbf43305186c15
 Changelog: Version 1.2.0 (22 Dec 2026)
  - New Theme Any App tool: adds 26Home Light, Dark, ClearLight and ClearDark icons for sideloaded apps that are not on the App Store, such as TrollLEDs.
  - Pick an app from a list with search and filters (No 26Home Icon, Sideloaded, All Apps). The list shows each app icon and finds the best icon file in the app bundle; apps that keep their artwork only in Assets.car use the installed app icon instead.
