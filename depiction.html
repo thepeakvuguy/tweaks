@@ -37,7 +37,7 @@
   <img src="icons/com.ios26iconpack.26homefetcher.png" alt="Package icon">
   <div>
     <h1>26Home Online Icon Fetcher</h1>
-    <p class="sub">Version 1.2.1 &middot; 22 Dec 2026 &middot; TTG&#x27;s repo</p>
+    <p class="sub">Version 1.2.2 &middot; 22 Dec 2026 &middot; TTG&#x27;s repo</p>
   </div>
 </header>
 <p>Fetch missing 26Home SolidGlass icons from the App Store.</p>
@@ -49,7 +49,7 @@
 <div class="card">
 <table>
   <tr><td>Package</td><td><code>com.ios26iconpack.26homefetcher</code></td></tr>
-  <tr><td>Version</td><td>1.2.1</td></tr>
+  <tr><td>Version</td><td>1.2.2</td></tr>
   <tr><td>Released</td><td>22 Dec 2026</td></tr>
   <tr><td>Requires</td><td>26Home 1.1.7, PreferenceLoader, iOS 15</td></tr>
   <tr><td>Architectures</td><td>iphoneos-arm64 (rootless), iphoneos-arm (rootful)</td></tr>
@@ -68,10 +68,16 @@
 </ol>
 <p>Icons fetched by older versions (1.1.0 to 1.1.4) show up in <b>Fetched Icons</b> when the page opens. If you installed 1.1.1 before, tap <b>Fetch</b> again to refresh the Clear files that 1.1.1 wrote.</p>
 <h2>Changelog</h2>
+  <h3>1.2.2 <small>22 Dec 2026</small></h3>
+    <ul>
+      <li>Fixed the Settings page on iOS 15, 16, 17 and 18. 1.2.0 could fail to load with "symbol not found in flat namespace (_OBJC_CLASS_$_PSButtonCell)" because PSButtonCell is a cell type name, not a class.</li>
+      <li>The Fetch and Delete rows now use standard PSButtonCell rows with no custom cell class. The page controller sets the bold blue Fetch text and the red Delete text on the labels.</li>
+      <li>Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.1, 1.2.0 and 1.1.7.</li>
+    </ul>
   <h3>1.2.1 <small>22 Dec 2026</small></h3>
     <ul>
-      <li>Fixed the Settings page on iOS 15, 16, 17 and 18. 1.2.0 could fail to load with "symbol not found in flat namespace (_OBJC_CLASS_$_PSButtonCell)" because the system does not export PSButtonCell to bundles. The Fetch and Delete button cells are now made at run time from the PSButtonCell class.</li>
-      <li>Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.0 and 1.1.7.</li>
+      <li>Removed the link-time PSButtonCell reference that stopped 1.2.0 from loading on iOS 15, 16, 17 and 18.</li>
+      <li>1.2.2 replaces the dead custom cell classes from 1.2.1 with standard PSButtonCell rows and controller label styling.</li>
     </ul>
   <h3>1.2.0 <small>22 Dec 2026</small></h3>
     <ul>

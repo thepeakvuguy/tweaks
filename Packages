@@ -1,6 +1,6 @@
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.2.1
+Version: 1.2.2
 Architecture: iphoneos-arm64
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
@@ -18,14 +18,20 @@ Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.2.1_iphoneos-arm64.deb
-Size: 307888
-MD5sum: c0f141d7ce1b430c5726deca18dc044b
-SHA1: 886ba4f6294aad4a9fabacc38d456d074f317bf6
-SHA256: 99676d1ad3b890dcdcd432211340e1cf20512c32299e0aa144f27c973dfc15d2
-Changelog: Version 1.2.1 (22 Dec 2026)
- - Fixed the Settings page on iOS 15, 16, 17 and 18. 1.2.0 could fail to load with "symbol not found in flat namespace (_OBJC_CLASS_$_PSButtonCell)" because the system does not export PSButtonCell to bundles. The Fetch and Delete button cells are now made at run time from the PSButtonCell class.
- - Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.0 and 1.1.7.
+Filename: debs/26Home-MissingIcons_1.2.2_iphoneos-arm64.deb
+Size: 307902
+MD5sum: bab9a6c794e0f744d1667f622242c32f
+SHA1: dbbd98c39aa0979239af0ae8a29d2e550337ed78
+SHA256: 457ad3169134db81ae82982f11e9fc8a3ee4bb67dcb553b37c25976b7f299d74
+Changelog: Version 1.2.2 (22 Dec 2026)
+ - Fixed the Settings page on iOS 15, 16, 17 and 18. 1.2.0 could fail to load with "symbol not found in flat namespace (_OBJC_CLASS_$_PSButtonCell)" because PSButtonCell is a cell type name, not a class.
+ - The Fetch and Delete rows now use standard PSButtonCell rows with no custom cell class. The page controller sets the bold blue Fetch text and the red Delete text on the labels.
+ - Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.1, 1.2.0 and 1.1.7.
+ .
+ **1.2.1** (22 Dec 2026)
+ .
+ - Removed the link-time PSButtonCell reference that stopped 1.2.0 from loading on iOS 15, 16, 17 and 18.
+ - 1.2.2 replaces the dead custom cell classes from 1.2.1 with standard PSButtonCell rows and controller label styling.
  .
  **1.2.0** (22 Dec 2026)
  .
@@ -117,7 +123,7 @@ Changelog: Version 1.2.1 (22 Dec 2026)
 
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.2.1
+Version: 1.2.2
 Architecture: iphoneos-arm
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
@@ -135,14 +141,20 @@ Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.2.1_iphoneos-arm.deb
-Size: 307860
-MD5sum: 141d7e83bb01e9a11933a019a4b07558
-SHA1: fca0436f08699463e607835d35e269edc2f1dde0
-SHA256: 2d774a6c203b07f9d8ec2fb311d311b0eb9a5ea37988849125c05598b420f6e3
-Changelog: Version 1.2.1 (22 Dec 2026)
- - Fixed the Settings page on iOS 15, 16, 17 and 18. 1.2.0 could fail to load with "symbol not found in flat namespace (_OBJC_CLASS_$_PSButtonCell)" because the system does not export PSButtonCell to bundles. The Fetch and Delete button cells are now made at run time from the PSButtonCell class.
- - Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.0 and 1.1.7.
+Filename: debs/26Home-MissingIcons_1.2.2_iphoneos-arm.deb
+Size: 307856
+MD5sum: c8fc3615cd1b04ccc5d9c60d08d99185
+SHA1: 2bf4c972ea82736c7ed99a0b324816d8c53317be
+SHA256: 85bab09177943a8d4b667238dbcf4c4443aec8402974cb111b7a76fa86a40b16
+Changelog: Version 1.2.2 (22 Dec 2026)
+ - Fixed the Settings page on iOS 15, 16, 17 and 18. 1.2.0 could fail to load with "symbol not found in flat namespace (_OBJC_CLASS_$_PSButtonCell)" because PSButtonCell is a cell type name, not a class.
+ - The Fetch and Delete rows now use standard PSButtonCell rows with no custom cell class. The page controller sets the bold blue Fetch text and the red Delete text on the labels.
+ - Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.1, 1.2.0 and 1.1.7.
+ .
+ **1.2.1** (22 Dec 2026)
+ .
+ - Removed the link-time PSButtonCell reference that stopped 1.2.0 from loading on iOS 15, 16, 17 and 18.
+ - 1.2.2 replaces the dead custom cell classes from 1.2.1 with standard PSButtonCell rows and controller label styling.
  .
  **1.2.0** (22 Dec 2026)
  .
