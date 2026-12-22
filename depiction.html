@@ -37,19 +37,19 @@
   <img src="icons/com.ios26iconpack.26homefetcher.png" alt="Package icon">
   <div>
     <h1>26Home Online Icon Fetcher</h1>
-    <p class="sub">Version 1.2.0 &middot; 22 Dec 2026 &middot; TTG&#x27;s repo</p>
+    <p class="sub">Version 1.2.1 &middot; 22 Dec 2026 &middot; TTG&#x27;s repo</p>
   </div>
 </header>
 <p>Fetch missing 26Home SolidGlass icons from the App Store.</p>
     <p>Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.</p>
-    <p>Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15 and later on arm64 and arm64e devices.</p>
+    <p>Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices.</p>
     <p>Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.</p>
     <p>The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.</p>
 <h2>Information</h2>
 <div class="card">
 <table>
   <tr><td>Package</td><td><code>com.ios26iconpack.26homefetcher</code></td></tr>
-  <tr><td>Version</td><td>1.2.0</td></tr>
+  <tr><td>Version</td><td>1.2.1</td></tr>
   <tr><td>Released</td><td>22 Dec 2026</td></tr>
   <tr><td>Requires</td><td>26Home 1.1.7, PreferenceLoader, iOS 15</td></tr>
   <tr><td>Architectures</td><td>iphoneos-arm64 (rootless), iphoneos-arm (rootful)</td></tr>
@@ -68,6 +68,11 @@
 </ol>
 <p>Icons fetched by older versions (1.1.0 to 1.1.4) show up in <b>Fetched Icons</b> when the page opens. If you installed 1.1.1 before, tap <b>Fetch</b> again to refresh the Clear files that 1.1.1 wrote.</p>
 <h2>Changelog</h2>
+  <h3>1.2.1 <small>22 Dec 2026</small></h3>
+    <ul>
+      <li>Fixed the Settings page on iOS 15, 16, 17 and 18. 1.2.0 could fail to load with "symbol not found in flat namespace (_OBJC_CLASS_$_PSButtonCell)" because the system does not export PSButtonCell to bundles. The Fetch and Delete button cells are now made at run time from the PSButtonCell class.</li>
+      <li>Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.0 and 1.1.7.</li>
+    </ul>
   <h3>1.2.0 <small>22 Dec 2026</small></h3>
     <ul>
       <li>New Theme Any App tool: adds 26Home Light, Dark, ClearLight and ClearDark icons for sideloaded apps that are not on the App Store, such as TrollLEDs.</li>

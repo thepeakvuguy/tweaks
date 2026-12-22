@@ -1,6 +1,6 @@
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.2.0
+Version: 1.2.1
 Architecture: iphoneos-arm64
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
@@ -9,7 +9,7 @@ Author: 26Home Icons
 Installed-Size: 555
 Description: Fetch missing 26Home SolidGlass icons from the App Store
  Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.
- Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15 and later on arm64 and arm64e devices.
+ Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices.
  Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
  The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
 Homepage: https://26home-icons-23lacw.freebuff.site/
@@ -18,12 +18,17 @@ Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.2.0_iphoneos-arm64.deb
-Size: 307848
-MD5sum: e112d720a1cdc67c56b8f379545c3873
-SHA1: ef750cf234aff9ce322f35a5956144cc3f79328b
-SHA256: cc03d3e3d67b7a2d77da87485fec72cf595fc74cc161b781f407fb2b919f0efe
-Changelog: Version 1.2.0 (22 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.2.1_iphoneos-arm64.deb
+Size: 307888
+MD5sum: c0f141d7ce1b430c5726deca18dc044b
+SHA1: 886ba4f6294aad4a9fabacc38d456d074f317bf6
+SHA256: 99676d1ad3b890dcdcd432211340e1cf20512c32299e0aa144f27c973dfc15d2
+Changelog: Version 1.2.1 (22 Dec 2026)
+ - Fixed the Settings page on iOS 15, 16, 17 and 18. 1.2.0 could fail to load with "symbol not found in flat namespace (_OBJC_CLASS_$_PSButtonCell)" because the system does not export PSButtonCell to bundles. The Fetch and Delete button cells are now made at run time from the PSButtonCell class.
+ - Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.0 and 1.1.7.
+ .
+ **1.2.0** (22 Dec 2026)
+ .
  - New Theme Any App tool: adds 26Home Light, Dark, ClearLight and ClearDark icons for sideloaded apps that are not on the App Store, such as TrollLEDs.
  - Pick an app from a list with search and filters (No 26Home Icon, Sideloaded, All Apps). The list shows each app icon and finds the best icon file in the app bundle; apps that keep their artwork only in Assets.car use the installed app icon instead.
  - Before and after preview: see the original app icon and all four new styles (Light, Dark, ClearLight and ClearDark). Turn styles on or off, then tap Apply to save them or Reject to go back. Nothing is written before Apply.
@@ -112,7 +117,7 @@ Changelog: Version 1.2.0 (22 Dec 2026)
 
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.2.0
+Version: 1.2.1
 Architecture: iphoneos-arm
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
@@ -121,7 +126,7 @@ Author: 26Home Icons
 Installed-Size: 555
 Description: Fetch missing 26Home SolidGlass icons from the App Store
  Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.
- Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15 and later on arm64 and arm64e devices.
+ Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices.
  Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
  The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
 Homepage: https://26home-icons-23lacw.freebuff.site/
@@ -130,12 +135,17 @@ Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.2.0_iphoneos-arm.deb
-Size: 307812
-MD5sum: b51f4ab3fc3cdef78aa38c61e46287fc
-SHA1: 035af04483bba6f260f91c71b5c1eddeb9453e75
-SHA256: ed5e9c38f8c4c7093509fe022b1aa23bb274dac42d062ddc8dbbf43305186c15
-Changelog: Version 1.2.0 (22 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.2.1_iphoneos-arm.deb
+Size: 307860
+MD5sum: 141d7e83bb01e9a11933a019a4b07558
+SHA1: fca0436f08699463e607835d35e269edc2f1dde0
+SHA256: 2d774a6c203b07f9d8ec2fb311d311b0eb9a5ea37988849125c05598b420f6e3
+Changelog: Version 1.2.1 (22 Dec 2026)
+ - Fixed the Settings page on iOS 15, 16, 17 and 18. 1.2.0 could fail to load with "symbol not found in flat namespace (_OBJC_CLASS_$_PSButtonCell)" because the system does not export PSButtonCell to bundles. The Fetch and Delete button cells are now made at run time from the PSButtonCell class.
+ - Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.0 and 1.1.7.
+ .
+ **1.2.0** (22 Dec 2026)
+ .
  - New Theme Any App tool: adds 26Home Light, Dark, ClearLight and ClearDark icons for sideloaded apps that are not on the App Store, such as TrollLEDs.
  - Pick an app from a list with search and filters (No 26Home Icon, Sideloaded, All Apps). The list shows each app icon and finds the best icon file in the app bundle; apps that keep their artwork only in Assets.car use the installed app icon instead.
  - Before and after preview: see the original app icon and all four new styles (Light, Dark, ClearLight and ClearDark). Turn styles on or off, then tap Apply to save them or Reject to go back. Nothing is written before Apply.
