@@ -15,12 +15,12 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Adds a separate 26Home Icons page with a Fetch Missing Icons (Online) button and options to manage the fetched icons: Disable All Fetched Icons, Disable Selected Fetched Icons, Enable All Fetched Icons and Delete Fetched Icons.\n\nIt finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250).\n\nClear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.\n\nThe tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It needs 26Home 1.1.7. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks."
+          "markdown": "Adds a separate 26Home Icons page with a Fetch Missing Icons (Online) button and options to manage the fetched icons: Disable All Fetched Icons, Disable Selected Fetched Icons, Enable All Fetched Icons and Delete Fetched Icons.\n\nIt finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Works on iOS 15 and later on arm64 and arm64e devices.\n\nClear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.\n\nThe tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks."
         },
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.1.4"
+          "text": "1.1.5"
         },
         {
           "class": "DepictionTableTextView",
@@ -45,14 +45,14 @@
         {
           "class": "DepictionTableTextView",
           "title": "Size",
-          "text": "83 KB"
+          "text": "169 KB"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**How to use**\n\n1. Install **26Home 1.1.7** first.\n2. Open **Settings** (or your Preferences app) and tap **26Home Icons**.\n3. Tap **Fetch Missing Icons (Online)**, then tap **Fetch**. Wait for the result.\n4. Tap **Respring Now**.\n\n**Fetched Icons**\n\n- **Disable All Fetched Icons** moves all icons added by this tweak out of the SolidGlass folders.\n- **Disable Selected Fetched Icons** shows a list; tap the icons to turn off, then tap **Disable**.\n- **Enable All Fetched Icons** puts disabled icons back.\n- **Delete Fetched Icons** removes the fetched icon files for good.\n\nRespring after a change. If you installed 1.1.1 before, tap **Fetch** again to refresh the Clear files that 1.1.1 wrote."
+          "markdown": "**How to use**\n\n1. Install **26Home 1.1.7** first. The package manager blocks 26Home Icons until 26Home (com.ngkhoi.26home) is installed.\n2. Open **Settings** (or your Preferences app) and tap **26Home Icons**.\n3. Tap **Fetch Missing Icons (Online)**, then tap **Fetch**. Wait for the result.\n4. Tap **Respring Now**.\n\n**Fetched Icons**\n\n- **Disable All Fetched Icons** moves all icons added by this tweak out of the SolidGlass folders.\n- **Disable Selected Fetched Icons** shows a list; tap the icons to turn off, then tap **Disable**.\n- **Enable All Fetched Icons** puts disabled icons back.\n- **Delete Fetched Icons** removes the fetched icon files for good.\n\nRespring after a change. If you installed 1.1.1 before, tap **Fetch** again to refresh the Clear files that 1.1.1 wrote.\n\n**iOS 16 and arm64e**\n\n1.1.5 works on iOS 15 through current versions and on arm64 and arm64e devices. If you fetch icons with an older version on iOS 16, update to 1.1.5, tap **Fetch** again, then tap **Respring Now**."
         },
         {
           "class": "DepictionMarkdownView",
@@ -64,6 +64,14 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "1.1.5  -  22 Dec 2026"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Fixed icons on iOS 16 and later: the tweak now writes PNG files itself (pure C, straight alpha) instead of using UIKit/CoreGraphics PNG export, which changed in iOS 16. The icon picture stays the same as on iOS 15.\n- Fixed the Settings page and Fetch button on arm64e devices (iPhone XS and newer): the PreferenceBundle now has a real arm64e slice with pointer authentication and the existing arm64 slice for older devices.\n- The package depends on 26Home (com.ngkhoi.26home). Package managers refuse to install it without 26Home, and postinst checks again so an upgrade cannot run without it.\n- Same Clear, Dark, Light and Dig2China renderer as 1.1.2 to 1.1.4."
+        },
         {
           "class": "DepictionHeaderView",
           "title": "1.1.4  -  22 Dec 2026"
