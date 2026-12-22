@@ -1,29 +1,45 @@
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.1.6
+Version: 1.2.0
 Architecture: iphoneos-arm64
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
 Maintainer: 26Home Icons
 Author: 26Home Icons
-Installed-Size: 301
+Installed-Size: 554
 Description: Fetch missing 26Home SolidGlass icons from the App Store
- Adds a separate 26Home Icons page with a Fetch Missing Icons (Online) button and options to manage the fetched icons: Disable All Fetched Icons, Disable Selected Fetched Icons, Enable All Fetched Icons and Delete Fetched Icons.
- It finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Works on iOS 15 and later on arm64 and arm64e devices.
+ Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.
+ Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15 and later on arm64 and arm64e devices.
  Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
- The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. Icons fetched by older versions (1.1.0 to 1.1.4) are found again, so the buttons work for them too. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
+ The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
 Homepage: https://26home-icons-23lacw.freebuff.site/
 Icon: https://twea.k.vu/icons/com.ios26iconpack.26homefetcher.png
 Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.1.6_iphoneos-arm64.deb
-Size: 88028
-MD5sum: 773ffbf7ed19eee4f07576fed86bbbb0
-SHA1: 2bea951a3d9a519315fcddb6e8e24f6b6f7421b4
-SHA256: 134aafe2b780541ecae7ace1d49b4ddccd7f345405fcefd94abf16efbcbe27a9
-Changelog: Version 1.1.6 (22 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.2.0_iphoneos-arm64.deb
+Size: 304352
+MD5sum: 3695860b7594ea7f16d099cdd4624b3e
+SHA1: 48feccb2df41e41467e93c561356618d1ca2b8ee
+SHA256: c1b41913b4798ee58e75e521fa5c7306c1b27cf83476a1fe7c6087c2678f7747
+Changelog: Version 1.2.0 (22 Dec 2026)
+ - New Theme Any App tool: adds 26Home Light, Dark, ClearLight and ClearDark icons for sideloaded apps that are not on the App Store, such as TrollLEDs.
+ - Pick an app from a list with search and filters (No 26Home Icon, Sideloaded, All Apps). The list shows each app icon and finds the best icon file in the app bundle; apps that keep their artwork only in Assets.car use the installed app icon instead.
+ - Before and after preview: see the original app icon and all four new styles (Light, Dark, ClearLight and ClearDark). Turn styles on or off, then tap Apply to save them or Reject to go back. Nothing is written before Apply.
+ - Existing 26Home icons are never overwritten. New files go through the same manifest as fetched icons, so Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now work for themed apps too.
+ - Low resolution source icons show a warning in the preview, so you can reject a theme if the Clear styles look soft.
+ - Includes everything from 1.1.7: the new page look, the icon picker upgrades and Respring Now. Same renderer, iOS 15 minimum and arm64 + arm64e slices as 1.1.6.
+ .
+ **1.1.7** (22 Dec 2026)
+ .
+ - New look for the 26Home Icons page: the tweak icon now shows in the Settings row, and the page has a compact header with the icon, name, tagline, version, live active and disabled icon counts and the last result.
+ - Shorter group footers. Fetch Missing Icons (Online) is bold blue in its own group. Delete Fetched Icons is red in its own group with a warning about deleting. New Respring Now button.
+ - Disable Selected list now shows app icons, sorts A to Z, has search, Select All and Select None, and shows the selected count on the Disable button.
+ - 1.1.7 was built as the first step; 1.2.0 includes all of it.
+ .
+ **1.1.6** (22 Dec 2026)
+ .
  - Fixed the Fetched Icons buttons. Disable All, Disable Selected, Enable All and Delete Fetched Icons now work for icons fetched by older versions (1.1.0 to 1.1.4). Before, the buttons said to fetch missing icons first when the icons were already on the phone.
  - The tweak now checks Light/Dark and ClearLight/ClearDark as separate pairs, so icons where 1.1.2 or 1.1.3 rewrote only the Clear files of 1.1.1 icons are found again.
  - A single file fetched for a stock-incomplete app (one 264x264 Light/Dark or one 250x250 ClearLight/ClearDark newer than the stock pack next to a stock file) is found too, because 1.1.1 to 1.1.4 wrote only the missing files for those apps.
@@ -96,30 +112,46 @@ Changelog: Version 1.1.6 (22 Dec 2026)
 
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.1.6
+Version: 1.2.0
 Architecture: iphoneos-arm
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
 Maintainer: 26Home Icons
 Author: 26Home Icons
-Installed-Size: 301
+Installed-Size: 554
 Description: Fetch missing 26Home SolidGlass icons from the App Store
- Adds a separate 26Home Icons page with a Fetch Missing Icons (Online) button and options to manage the fetched icons: Disable All Fetched Icons, Disable Selected Fetched Icons, Enable All Fetched Icons and Delete Fetched Icons.
- It finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Works on iOS 15 and later on arm64 and arm64e devices.
+ Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.
+ Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15 and later on arm64 and arm64e devices.
  Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
- The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. Icons fetched by older versions (1.1.0 to 1.1.4) are found again, so the buttons work for them too. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
+ The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
 Homepage: https://26home-icons-23lacw.freebuff.site/
 Icon: https://twea.k.vu/icons/com.ios26iconpack.26homefetcher.png
 Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.1.6_iphoneos-arm.deb
-Size: 87984
-MD5sum: f85aa4c99646a0e58a4f0a1352789780
-SHA1: 98324279e75213697ce2d0767c75bad38bb35843
-SHA256: 6a891f75d1ad136dce650873a002a56bcc84b3e2bd0c9f9f40c118c3b10dc7bc
-Changelog: Version 1.1.6 (22 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.2.0_iphoneos-arm.deb
+Size: 304314
+MD5sum: 8f33d9f9963d5ec8e7ae42eb048963f3
+SHA1: 7321233d5c0d784898b76bc41085e3cde59c61d3
+SHA256: e85f5a25e75fcf38c67038b78152dbbcd59e9cb4781b6977b67c8d0f9503032f
+Changelog: Version 1.2.0 (22 Dec 2026)
+ - New Theme Any App tool: adds 26Home Light, Dark, ClearLight and ClearDark icons for sideloaded apps that are not on the App Store, such as TrollLEDs.
+ - Pick an app from a list with search and filters (No 26Home Icon, Sideloaded, All Apps). The list shows each app icon and finds the best icon file in the app bundle; apps that keep their artwork only in Assets.car use the installed app icon instead.
+ - Before and after preview: see the original app icon and all four new styles (Light, Dark, ClearLight and ClearDark). Turn styles on or off, then tap Apply to save them or Reject to go back. Nothing is written before Apply.
+ - Existing 26Home icons are never overwritten. New files go through the same manifest as fetched icons, so Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now work for themed apps too.
+ - Low resolution source icons show a warning in the preview, so you can reject a theme if the Clear styles look soft.
+ - Includes everything from 1.1.7: the new page look, the icon picker upgrades and Respring Now. Same renderer, iOS 15 minimum and arm64 + arm64e slices as 1.1.6.
+ .
+ **1.1.7** (22 Dec 2026)
+ .
+ - New look for the 26Home Icons page: the tweak icon now shows in the Settings row, and the page has a compact header with the icon, name, tagline, version, live active and disabled icon counts and the last result.
+ - Shorter group footers. Fetch Missing Icons (Online) is bold blue in its own group. Delete Fetched Icons is red in its own group with a warning about deleting. New Respring Now button.
+ - Disable Selected list now shows app icons, sorts A to Z, has search, Select All and Select None, and shows the selected count on the Disable button.
+ - 1.1.7 was built as the first step; 1.2.0 includes all of it.
+ .
+ **1.1.6** (22 Dec 2026)
+ .
  - Fixed the Fetched Icons buttons. Disable All, Disable Selected, Enable All and Delete Fetched Icons now work for icons fetched by older versions (1.1.0 to 1.1.4). Before, the buttons said to fetch missing icons first when the icons were already on the phone.
  - The tweak now checks Light/Dark and ClearLight/ClearDark as separate pairs, so icons where 1.1.2 or 1.1.3 rewrote only the Clear files of 1.1.1 icons are found again.
  - A single file fetched for a stock-incomplete app (one 264x264 Light/Dark or one 250x250 ClearLight/ClearDark newer than the stock pack next to a stock file) is found too, because 1.1.1 to 1.1.4 wrote only the missing files for those apps.
