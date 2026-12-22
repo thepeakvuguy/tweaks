@@ -1,6 +1,6 @@
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.1.5
+Version: 1.1.6
 Architecture: iphoneos-arm64
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
@@ -11,19 +11,28 @@ Description: Fetch missing 26Home SolidGlass icons from the App Store
  Adds a separate 26Home Icons page with a Fetch Missing Icons (Online) button and options to manage the fetched icons: Disable All Fetched Icons, Disable Selected Fetched Icons, Enable All Fetched Icons and Delete Fetched Icons.
  It finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Works on iOS 15 and later on arm64 and arm64e devices.
  Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
- The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
+ The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. Icons fetched by older versions (1.1.0 to 1.1.4) are found again, so the buttons work for them too. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
 Homepage: https://26home-icons-23lacw.freebuff.site/
 Icon: https://twea.k.vu/icons/com.ios26iconpack.26homefetcher.png
 Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.1.5_iphoneos-arm64.deb
-Size: 86532
-MD5sum: 9586762b94a2a77ac40fdf7ffd995de2
-SHA1: d9fb83205a84096f89d3bd9e88dea7894a7e5d79
-SHA256: 57ea8c43ae4f64b40d963aeb8e517d65327c8bc4264dde75c51a12f483f4660c
-Changelog: Version 1.1.5 (22 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.1.6_iphoneos-arm64.deb
+Size: 87082
+MD5sum: f439b1ff554dbb2e43e95cdb46a5b7fa
+SHA1: 1b720b295967ba2e445b6be694e2d35e73094d77
+SHA256: a8f3a7a2b5e80fc28698655167f7a8d94925869f3ac92ffd6c8b0ca290a45be2
+Changelog: Version 1.1.6 (22 Dec 2026)
+ - Fixed the Fetched Icons buttons. Disable All, Disable Selected, Enable All and Delete Fetched Icons now work for icons fetched by older versions (1.1.0 to 1.1.4). Before, the buttons said to fetch missing icons first when the icons were already on the phone.
+ - The tweak now checks Light/Dark and ClearLight/ClearDark as separate pairs, so icons where 1.1.2 or 1.1.3 rewrote only the Clear files of 1.1.1 icons are found again.
+ - A manifest left marked migrated but empty by 1.1.4 or 1.1.5 is checked again when the page opens or a button is tapped.
+ - Fetch now also writes old Light/Dark files that this tweak wrote again, together with the Clear files, with the 1.1.5 built-in PNG encoder.
+ - The Fetch result says that apps not on the App Store are normal for TrollStore and sideloaded apps.
+ - Same icon renderer, iOS 16 encoder and 26Home dependency as 1.1.5.
+ .
+ **1.1.5** (22 Dec 2026)
+ .
  - Fixed icons on iOS 16 and later: the tweak now writes PNG files itself (pure C, straight alpha) instead of using UIKit/CoreGraphics PNG export, which changed in iOS 16. The icon picture stays the same as on iOS 15.
  - Fixed the Settings page and Fetch button on arm64e devices (iPhone XS and newer): the PreferenceBundle now has a real arm64e slice with pointer authentication and the existing arm64 slice for older devices.
  - The package depends on 26Home (com.ngkhoi.26home). Package managers refuse to install it without 26Home, and postinst checks again so an upgrade cannot run without it.
@@ -86,7 +95,7 @@ Changelog: Version 1.1.5 (22 Dec 2026)
 
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.1.5
+Version: 1.1.6
 Architecture: iphoneos-arm
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
@@ -97,19 +106,28 @@ Description: Fetch missing 26Home SolidGlass icons from the App Store
  Adds a separate 26Home Icons page with a Fetch Missing Icons (Online) button and options to manage the fetched icons: Disable All Fetched Icons, Disable Selected Fetched Icons, Enable All Fetched Icons and Delete Fetched Icons.
  It finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Works on iOS 15 and later on arm64 and arm64e devices.
  Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
- The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
+ The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. Icons fetched by older versions (1.1.0 to 1.1.4) are found again, so the buttons work for them too. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
 Homepage: https://26home-icons-23lacw.freebuff.site/
 Icon: https://twea.k.vu/icons/com.ios26iconpack.26homefetcher.png
 Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.1.5_iphoneos-arm.deb
-Size: 86492
-MD5sum: dccecccd138e2789b8d7eac150f3663c
-SHA1: abc25b1515dfc29de646d94aea78a0833215ad9c
-SHA256: 4f63b2062202d61ae8191f7d428eb4232fd6932d2dce3e305fae9961b9c7b772
-Changelog: Version 1.1.5 (22 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.1.6_iphoneos-arm.deb
+Size: 87040
+MD5sum: 6eb8cd4712d30bb69c6bc2375b241029
+SHA1: 1e6722bc11839a70f26a4a99ddeccc80689c5d4e
+SHA256: 03a19bb13fce3c774ba7900c89cb5bf23557c408d4d40a21f76854e9bcc00eb1
+Changelog: Version 1.1.6 (22 Dec 2026)
+ - Fixed the Fetched Icons buttons. Disable All, Disable Selected, Enable All and Delete Fetched Icons now work for icons fetched by older versions (1.1.0 to 1.1.4). Before, the buttons said to fetch missing icons first when the icons were already on the phone.
+ - The tweak now checks Light/Dark and ClearLight/ClearDark as separate pairs, so icons where 1.1.2 or 1.1.3 rewrote only the Clear files of 1.1.1 icons are found again.
+ - A manifest left marked migrated but empty by 1.1.4 or 1.1.5 is checked again when the page opens or a button is tapped.
+ - Fetch now also writes old Light/Dark files that this tweak wrote again, together with the Clear files, with the 1.1.5 built-in PNG encoder.
+ - The Fetch result says that apps not on the App Store are normal for TrollStore and sideloaded apps.
+ - Same icon renderer, iOS 16 encoder and 26Home dependency as 1.1.5.
+ .
+ **1.1.5** (22 Dec 2026)
+ .
  - Fixed icons on iOS 16 and later: the tweak now writes PNG files itself (pure C, straight alpha) instead of using UIKit/CoreGraphics PNG export, which changed in iOS 16. The icon picture stays the same as on iOS 15.
  - Fixed the Settings page and Fetch button on arm64e devices (iPhone XS and newer): the PreferenceBundle now has a real arm64e slice with pointer authentication and the existing arm64 slice for older devices.
  - The package depends on 26Home (com.ngkhoi.26home). Package managers refuse to install it without 26Home, and postinst checks again so an upgrade cannot run without it.

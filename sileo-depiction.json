@@ -15,12 +15,12 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Adds a separate 26Home Icons page with a Fetch Missing Icons (Online) button and options to manage the fetched icons: Disable All Fetched Icons, Disable Selected Fetched Icons, Enable All Fetched Icons and Delete Fetched Icons.\n\nIt finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Works on iOS 15 and later on arm64 and arm64e devices.\n\nClear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.\n\nThe tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks."
+          "markdown": "Adds a separate 26Home Icons page with a Fetch Missing Icons (Online) button and options to manage the fetched icons: Disable All Fetched Icons, Disable Selected Fetched Icons, Enable All Fetched Icons and Delete Fetched Icons.\n\nIt finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Works on iOS 15 and later on arm64 and arm64e devices.\n\nClear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.\n\nThe tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. Icons fetched by older versions (1.1.0 to 1.1.4) are found again, so the buttons work for them too. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks."
         },
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.1.5"
+          "text": "1.1.6"
         },
         {
           "class": "DepictionTableTextView",
@@ -45,14 +45,14 @@
         {
           "class": "DepictionTableTextView",
           "title": "Size",
-          "text": "169 KB"
+          "text": "171 KB"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**How to use**\n\n1. Install **26Home 1.1.7** first. The package manager blocks 26Home Icons until 26Home (com.ngkhoi.26home) is installed.\n2. Open **Settings** (or your Preferences app) and tap **26Home Icons**.\n3. Tap **Fetch Missing Icons (Online)**, then tap **Fetch**. Wait for the result.\n4. Tap **Respring Now**.\n\n**Fetched Icons**\n\n- **Disable All Fetched Icons** moves all icons added by this tweak out of the SolidGlass folders.\n- **Disable Selected Fetched Icons** shows a list; tap the icons to turn off, then tap **Disable**.\n- **Enable All Fetched Icons** puts disabled icons back.\n- **Delete Fetched Icons** removes the fetched icon files for good.\n\nRespring after a change. If you installed 1.1.1 before, tap **Fetch** again to refresh the Clear files that 1.1.1 wrote.\n\n**iOS 16 and arm64e**\n\n1.1.5 works on iOS 15 through current versions and on arm64 and arm64e devices. If you fetch icons with an older version on iOS 16, update to 1.1.5, tap **Fetch** again, then tap **Respring Now**."
+          "markdown": "**How to use**\n\n1. Install **26Home 1.1.7** first. The package manager blocks 26Home Icons until 26Home (com.ngkhoi.26home) is installed.\n2. Open **Settings** (or your Preferences app) and tap **26Home Icons**.\n3. Tap **Fetch Missing Icons (Online)**, then tap **Fetch**. Wait for the result.\n4. Tap **Respring Now**.\n\n**Fetched Icons**\n\n- **Disable All Fetched Icons** moves all icons added by this tweak out of the SolidGlass folders.\n- **Disable Selected Fetched Icons** shows a list; tap the icons to turn off, then tap **Disable**.\n- **Enable All Fetched Icons** puts disabled icons back.\n- **Delete Fetched Icons** removes the fetched icon files for good.\n\nRespring after a change. Icons fetched by older versions (1.1.0 to 1.1.4) are found when the page opens, so Disable, Enable and Delete work for them too. If you installed 1.1.1 before, tap **Fetch** again to refresh the Clear files that 1.1.1 wrote.\n\n**iOS 16 and arm64e**\n\n1.1.6 works on iOS 15 through current versions and on arm64 and arm64e devices. If you fetch icons with an older version on iOS 16, update to 1.1.6, tap **Fetch** again, then tap **Respring Now**."
         },
         {
           "class": "DepictionMarkdownView",
@@ -64,6 +64,14 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "1.1.6  -  22 Dec 2026"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Fixed the Fetched Icons buttons. Disable All, Disable Selected, Enable All and Delete Fetched Icons now work for icons fetched by older versions (1.1.0 to 1.1.4). Before, the buttons said to fetch missing icons first when the icons were already on the phone.\n- The tweak now checks Light/Dark and ClearLight/ClearDark as separate pairs, so icons where 1.1.2 or 1.1.3 rewrote only the Clear files of 1.1.1 icons are found again.\n- A manifest left marked migrated but empty by 1.1.4 or 1.1.5 is checked again when the page opens or a button is tapped.\n- Fetch now also writes old Light/Dark files that this tweak wrote again, together with the Clear files, with the 1.1.5 built-in PNG encoder.\n- The Fetch result says that apps not on the App Store are normal for TrollStore and sideloaded apps.\n- Same icon renderer, iOS 16 encoder and 26Home dependency as 1.1.5."
+        },
         {
           "class": "DepictionHeaderView",
           "title": "1.1.5  -  22 Dec 2026"
