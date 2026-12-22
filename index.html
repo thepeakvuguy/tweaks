@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>26Home Missing Icons - downloads</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; margin: 2rem auto; max-width: 34rem; padding: 0 1rem; line-height: 1.5; color: #111; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  a { color: #0a84ff; }
+  a.dl { display: block; margin: 1rem 0; padding: 1rem; border-radius: 12px; background: #0a84ff; color: #fff; text-decoration: none; font-weight: 600; }
+  a.dl small { display: block; font-weight: 400; opacity: .9; }
+  code { background: #eee; padding: 0 .25rem; border-radius: 4px; word-break: break-all; }
+  li { margin: .35rem 0; }
+  label { display: block; margin: .9rem 0 .3rem; font-weight: 600; }
+  textarea, input[type=text] { display: block; width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: .7rem; border: 1px solid #c7c7cc; border-radius: 10px; background: #fff; color: #111; -webkit-appearance: none; }
+  textarea { min-height: 9rem; resize: vertical; }
+  button { display: block; width: 100%; margin: 1.2rem 0 .5rem; padding: 1rem; border: 0; border-radius: 12px; background: #34c759; color: #fff; font: inherit; font-size: 17px; font-weight: 600; -webkit-appearance: none; cursor: pointer; }
+  button:active { opacity: .8; }
+  .hint { font-size: .9rem; color: #555; }
+  .warn { border: 2px solid #c00; border-radius: 12px; padding: .2rem 1rem 1rem; background: #fff4f4; }
+  .warn h2 { color: #c00; margin-top: 1rem; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .repo-btn { display: flex; align-items: center; gap: .8rem; margin: .6rem 0; padding: .7rem .9rem; border: 1px solid #c7c7cc; border-radius: 12px; background: #f7f7fa; color: #111; text-decoration: none; font-size: 1.05rem; font-weight: 600; }
+  .repo-btn:active { opacity: .75; }
+  .repo-btn img { width: 44px; height: 44px; border-radius: 10px; flex: none; }
+  .repo-btn span { display: block; line-height: 1.25; }
+  .repo-btn small { display: block; font-weight: 400; font-size: .85rem; color: #555; }
+  .repo-row { margin: 1rem 0 .4rem; }
+</style>
+</head>
+<body>
+<h1>26Home Missing Icons (add-on tweak)</h1>
+<div class="warn">
+<h2>Settings crashes after 1.0.5? Remove 1.0.5 first</h2>
+<ol>
+  <li>Open <b>Sileo &rarr; Installed</b>. Find <b>26Home Online Icon Fetcher</b> (version 1.0.5) and tap <b>Remove</b>.</li>
+  <li>If Sileo is not available, open <b>Filza</b> and delete these two old files: <code>/var/jb/Library/MobileSubstrate/DynamicLibraries/26HomeFetcher.dylib</code> and <code>/var/jb/Library/MobileSubstrate/DynamicLibraries/26HomeFetcher.plist</code>.</li>
+  <li>Respring. Force-close Settings and your Preferences app, then open Settings again. It opens again because the old add-on is gone.</li>
+  <li>Install <b>1.1.3</b> from this page. Do not install 1.0.4 or 1.0.5 again.</li>
+</ol>
+<p>The 1.1.x package also deletes the two old files when you install it over 1.0.5. If Settings still crashes, remove 1.0.5 first with the steps above.</p>
+</div>
+<p><b>Install 26Home first. This tweak needs 26Home 1.1.7.</b> The add-on gives you a separate settings page named <b>26Home Icons</b> with one button, <b>Fetch Missing Icons (Online)</b>. It saves icons to 26Home's SolidGlass folders. It does nothing without 26Home.</p>
+<div id="repo-section" style="display:none">
+<h2 id="add-repo">Add the repo in your package manager</h2>
+<p>Tap the button for your package manager. It opens the app and asks to add this source:</p>
+<p><code id="repo-url"></code></p>
+<div class="repo-row">
+  <a class="repo-btn" id="repo-sileo" href="#"><img src="logos/sileo.png" width="44" height="44" alt="Sileo logo"><span>Add repo in Sileo<small>Opens the Sileo app</small></span></a>
+  <a class="repo-btn" id="repo-zebra" href="#"><img src="logos/zebra.png" width="44" height="44" alt="Zebra logo"><span>Add repo in Zebra<small>Opens the Zebra app</small></span></a>
+  <a class="repo-btn" id="repo-cydia" href="#"><img src="logos/cydia.png" width="44" height="44" alt="Cydia logo"><span>Add repo in Cydia<small>Opens the Cydia app</small></span></a>
+</div>
+<p class="hint">After you add the repo, open it, tap <b>26Home Online Icon Fetcher</b> and tap <b>Install</b>. The package page in your manager shows the full info and changelog. If a button does not open your app, copy the repo URL into the Sources page.</p>
+</div>
+<p><b>Current tweak version: 1.1.3</b> (for rootless arm64: iPhone 6s Plus, iOS 15).</p>
+<p><b>What is new in 1.1.3:</b></p>
+<ul>
+  <li><b>New home: the 26Home repo.</b> Add the repo in Sileo, Zebra or Cydia with the buttons above. Updates come from the repo. Direct download stays as a backup.</li>
+  <li><b>Full info and changelog in your package manager.</b> The package page in Sileo, Zebra and Cydia shows the icon, banner, full description, steps to use it and the full changelog (1.0.0 to 1.1.3).</li>
+  <li><b>Same icons as 1.1.2.</b> The Clear and Tinted renderer did not change. 1.1.3 is a version bump so the package managers see the new build.</li>
+</ul>
+<p><b>What was new in 1.1.2:</b></p>
+<ul>
+  <li><b>Clear and Tinted fix for full-art and text-logo apps.</b> 1.1.1 made the Clear icon from one flat white glyph mask. For an icon whose art fills the square, or whose glyph is a detailed picture, that mask gave a white blob or white-on-white. 1.1.2 looks at the artwork and picks one of four Clear styles:
+    <ul>
+      <li><b>Clean logo on a simple background:</b> flat white glyph, same as 1.1.1. Three+, DuckDuckGo, YouTube, Discord, Chrome, Gmail and the other simple logos do not change.</li>
+      <li><b>Detailed illustration on a simple background:</b> the glyph keeps the artwork luminance as white alpha, like the stock pack busy icons (Call of Duty, Pok&eacute;mon GO, Crossy Road). Dig2China and Dig2China Free now show the miner helmet, goggles, face, shirt and outlines as a grey glass etch, not a flat blob.</li>
+      <li><b>Bright light logo on a busy colorful background:</b> the white glyph mask comes from the bright low-saturation pixels. 1.1.1.1 now shows clean white <b>1<sup>4</sup></b> numerals on the glass tile, like the stock pack Instagram camera. Instagram also gets a clean white camera instead of a messy mask.</li>
+      <li><b>Busy full-art icon with no clean logo:</b> the whole artwork luminance becomes white alpha, like the stock pack Minecraft / Pok&eacute;mon GO / Maps icons. Dark outlines and dark areas stay dim; bright areas stay bright.</li>
+    </ul>
+    The background detect is also better: it finds the dominant border colour and fits a vertical gradient with outlier weighting, so a desk strip or other edge detail no longer breaks the background colour. ClearDark gets the same bytes as ClearLight (like the stock pack), and 26Home makes Tinted from ClearLight, so Tinted is fixed too.
+  </li>
+  <li><b>Upgrade from 1.1.1: tap Fetch again.</b> 1.1.1 already wrote all four files for the apps it found, so a normal fetch would skip them. 1.1.2 finds the ClearLight / ClearDark files that 1.1.1 wrote (they are newer than the untouched stock pack files) and writes new Clear files for those apps. Light and Dark files stay as they are. Stock pack icons and custom icons are not overwritten. The known-good Clear icons for Three+ and DuckDuckGo use the same background mask as 1.1.1, so they do not change (checked: no pixel difference above rounding).
+  </li>
+  <li>Checked on Linux side by side with the stock pack Clear icons: 1.1.1.1, Dig2China, Dig2China Free, Instagram, and Three+ and DuckDuckGo (unchanged, no regression). Not yet checked on a phone; see "What was not tested" below.</li>
+</ul>
+<p><b>What was new in 1.1.1:</b></p>
+<ul>
+  <li><b>All four main pack folders.</b> The stock 26Home 1.1.7 SolidGlass pack has these icon folders: <code>Light</code> (151 PNG), <code>Dark</code> (107), <code>ClearLight</code> (227), <code>ClearDark</code> (232), plus <code>DarkNS</code> (148 PNG, 256&times;256, file name <code>&lt;bundleID&gt;.png</code>) and an empty <code>DefaultNS</code>. There is <b>no Tinted folder</b>: 26Home makes Tinted icons at run time by tinting the Clear icon. The fetcher now writes every main variant, with the same file names (<code>&lt;bundleID&gt;-large.png</code>) and the same pixel sizes:<br>
+    <code>SolidGlass/Light/&lt;bundleID&gt;-large.png</code> &mdash; 264&times;264<br>
+    <code>SolidGlass/Dark/&lt;bundleID&gt;-large.png</code> &mdash; 264&times;264<br>
+    <code>SolidGlass/ClearLight/&lt;bundleID&gt;-large.png</code> &mdash; 250&times;250<br>
+    <code>SolidGlass/ClearDark/&lt;bundleID&gt;-large.png</code> &mdash; 250&times;250 (same bytes as ClearLight, like the stock pack)
+    <br><code>DarkNS</code> and <code>DefaultNS</code> are not filled. <code>DarkNS</code> is a special override that 26Home uses for some apps; when an app has no <code>DarkNS</code> file, 26Home uses the <code>Dark</code> file written by the fetcher. The stock <code>DarkNS</code> icons stay untouched.
+  </li>
+  <li><b>Pack-style icons.</b> The 1.1.0 icons used a 256&times;256 superellipse and copied the Light icon to Dark, so Dark looked like a normal icon. 1.1.1 uses a new renderer measured from the stock pack icons:
+    <ul>
+      <li><b>Shape:</b> rounded square with continuous corners, corner radius 0.352 &times; size and exponent 2.9 (fitted on the stock Light/Dark/Clear icons).</li>
+      <li><b>Light:</b> App Store art in that shape, plus a light glass rim when the art has no rim of its own (the stock pack art already has Apple's Liquid Glass rim).</li>
+      <li><b>Dark:</b> the pack's dark glass tile (grey gradient from about 52 to 15) with the app logo as the glyph: a colorful logo keeps its colors, a white logo gets the app's own background colors as a gradient. Apps with a dark background (Spotify, Threads, TikTok, ...) stay unchanged, exactly like the stock pack. Plus the glass rim.</li>
+      <li><b>ClearLight / ClearDark:</b> the pack's clear glass tile: white with low alpha, a white glyph from the app artwork and the glass rim. (1.1.1 flat mask; replaced in 1.1.2, see above.)</li>
+    </ul>
+    The renderer was checked on Linux next to the stock pack icons (YouTube, Discord, Threads, Spotify, Amazon) and against a requested app that has no pack icon (Three+).
+  </li>
+  <li><b>Icon cache and notifications.</b> 26Home keeps generated icons in a disk folder <code>/var/mobile/Library/Caches/ngkhoi.26home.icons/&lt;key&gt;.png</code> and in memory, and it checks that cache <b>before</b> it looks at the pack icons. So a cached old icon can hide a new pack icon until the cache is cleared. 1.1.0 already deleted the same four cache paths that 26Home's own <b>Clear Icon Cache</b> deletes (<code>ngkhoi.26home.icons</code>, <code>26Home_IconCache</code>, <code>com.apple.IconsCache</code>, <code>com.apple.springboard</code>) and sent <code>ngkhoi.26home.clearCache</code> and <code>ngkhoi.26home.UpdateIconStyle</code>. 1.1.1 also sends <code>ngkhoi.26home.PurgeCaches</code>, which drops the cached home screen icon images inside 26Home, and the new Clear files give 26Home a real premade icon for Clear and Tinted. Then respring.</li>
+  <li><b>Upgrade from 1.1.0.</b> If an app has Light and Dark files only (the same 256&times;256 PNG in both, which is what 1.1.0 wrote) and no Clear files, the fetcher fetches the app again and writes all four files in the new pack style. Stock or custom icons are not overwritten: if only some of the four files are missing, only the missing files are written.</li>
+  <li><b>Status file.</b> It now also has <code>variants</code> (<code>Light,Dark,ClearLight,ClearDark</code>) and <code>cacheCleared</code> (<code>1</code> after a fetch that cleared the cache).</li>
+</ul>
+<p>1.1.0 and 1.1.1 worked on TTG's iPhone 6s Plus: the <b>26Home Icons</b> page opened and the fetch added icons. In 1.1.1, Clear and Tinted were good for Three+ and DuckDuckGo, and Dark was fine; 1.1.1.1 and Dig2China looked bad in Clear and Tinted. The 1.1.3 package was built and checked on Linux only. See "What was not tested" below.</p>
+<p><a href="#report"><b>Install error or page problem? Tap here to send it to me.</b></a></p>
+
+<h2>Step 1: Install 26Home 1.1.7 first</h2>
+<p>dylv's repo (add it in Sileo as a source):<br>
+<a href="https://winaviation.github.io/repo">https://winaviation.github.io/repo</a></p>
+<p>Direct file: <a href="https://winaviation.github.io/repo/debs/com.ngkhoi.26home_1.1.7_iphoneos-arm64.deb">26Home 1.1.7 .deb (iphoneos-arm64)</a></p>
+<p>After you install 26Home, check that the 26Home page opens. Then respring.</p>
+
+<h2>Step 2: Install this tweak (version 1.1.3)</h2>
+<p><b>From the repo (easiest):</b> add the repo above, open <b>26Home Online Icon Fetcher</b> and tap <b>Install</b>. Then respring.</p>
+<p><b>Direct download (backup):</b></p>
+<a class="dl" href="debs/26Home-MissingIcons_1.1.3_iphoneos-arm64.deb">Download 26Home Missing Icons 1.1.3 for rootless jailbreak (arm64)<small>Dopamine, palera1n rootless &middot; iphoneos-arm64</small></a>
+<a class="dl" href="debs/26Home-MissingIcons_1.1.3_iphoneos-arm.deb">Download 26Home Missing Icons 1.1.3 for rootful jailbreak (arm)<small>checkra1n &middot; iphoneos-arm</small></a>
+<ol>
+  <li>Tap the right download button. Safari saves the <code>.deb</code> file to <b>Files &rarr; Downloads</b> (on disk: <code>/var/mobile/Downloads</code>).</li>
+  <li>Open <b>Filza</b>, go to Downloads, tap the <code>.deb</code> file, then tap <b>Install</b>. If 1.0.4 or 1.0.5 is still installed and Settings crashes, remove it first (see the red box at the top).</li>
+  <li><b>Respring.</b> Or force-close Settings and your Preferences app (swipe them away in the app switcher), then open them again.</li>
+  <li>Open the tweak preferences list in <b>Settings</b> or in your <b>Preferences</b> app. Tap <b>26Home Icons</b>.</li>
+  <li>If you installed 1.1.1 before: install 1.1.3, then tap <b>Fetch Missing Icons (Online)</b> and <b>Fetch</b> again. It refreshes the Clear files that 1.1.1 wrote (for example 1.1.1.1 and Dig2China).</li>
+  <li>Tap <b>Fetch Missing Icons (Online)</b>, then tap <b>Fetch</b>. Wait. The alert shows the result. Tap <b>Respring Now</b>.</li>
+</ol>
+<p>With SSH instead (rootless; drop <code>/var/jb</code> on rootful):<br>
+<code>/var/jb/usr/bin/dpkg -i /var/mobile/26Home-MissingIcons_1.1.3_iphoneos-arm64.deb</code><br>
+then respring (for example with Sileo, or run <code>killall -9 backboardd</code>).</p>
+
+<h2>What to check on the phone after the fetch (1.1.3)</h2>
+<ol>
+  <li><b>Files.</b> In Filza open <code>/var/jb/Library/Application Support/26Home/SolidGlass/</code> (rootful: <code>/Library/Application Support/26Home/SolidGlass/</code>). Each fetched app must have four files:
+    <ul>
+      <li><code>Light/&lt;bundleID&gt;-large.png</code> &mdash; 264&times;264</li>
+      <li><code>Dark/&lt;bundleID&gt;-large.png</code> &mdash; 264&times;264</li>
+      <li><code>ClearLight/&lt;bundleID&gt;-large.png</code> &mdash; 250&times;250</li>
+      <li><code>ClearDark/&lt;bundleID&gt;-large.png</code> &mdash; 250&times;250</li>
+    </ul>
+    In Filza the image details show the pixel size.</li>
+  <li><b>Cache.</b> <code>/var/mobile/Library/Caches/ngkhoi.26home.icons</code> should be gone or empty right after the fetch (26Home creates it again when it needs it).</li>
+  <li><b>Status file.</b> In <code>/var/mobile/Library/Preferences/com.ios26iconpack.26homefetcher.plist</code>: <code>version</code> = <b>1.1.3</b>, <code>variants</code> = <code>Light,Dark,ClearLight,ClearDark</code>, <code>cacheCleared</code> = <code>1</code>, and <code>lastFetch</code> starts with "Added icons for ... (Light, Dark and Clear)".</li>
+  <li><b>Home screen.</b> Open 26Home settings and try each design: Default (Light), Dark, Clear and Tinted. The fetched icons must have the same shape and glass look as the stock pack icons. For Clear and Tinted, 26Home uses the ClearLight / ClearDark files.</li>
+  <li><b>DarkNS.</b> If an app has a <code>DarkNS/&lt;bundleID&gt;.png</code> in the stock pack, 26Home uses that file for the Dark design, not the fetched <code>Dark</code> file. That is normal.</li>
+  <li><b>If an icon looks the same as before:</b> open 26Home settings, tap <b>Clear Icon Cache</b>, then respring. If only the Clear / Tinted icon still looks old, tap Fetch again (1.1.2 rewrites Clear files that are newer than the stock pack files). If it still looks old, in Filza delete <code>ClearLight/&lt;bundleID&gt;-large.png</code> and <code>ClearDark/&lt;bundleID&gt;-large.png</code> for that app, then tap Fetch again. If an icon still looks wrong, send a report with the app name and what you see.</li>
+</ol>
+
+<h2>If the 26Home Icons entry or the button does not show</h2>
+<ol>
+  <li>Check that 26Home 1.1.7 is installed and that its page opens.</li>
+  <li>Respring. Or force-close Settings and your Preferences app, then open them again. An app stays in the background, so it only reads the new preference files when it starts again.</li>
+  <li>Open <b>Sileo &rarr; Installed</b> and check that <b>26Home Online Icon Fetcher</b> is version <b>1.1.2</b>.</li>
+  <li>In <b>Filza</b>, check that these files exist:
+    <ul>
+      <li><code>/var/jb/Library/PreferenceLoader/Preferences/26HomeIcons.plist</code></li>
+      <li><code>/var/jb/Library/PreferenceBundles/26HomeIconsPrefs.bundle/</code> with <code>Info.plist</code>, <code>Root.plist</code> and <code>26HomeIconsPrefs</code></li>
+    </ul>
+    Also check that the old <code>/var/jb/Library/MobileSubstrate/DynamicLibraries/26HomeFetcher.dylib</code> and <code>26HomeFetcher.plist</code> are <b>gone</b>. They are from 1.0.x and must not stay on the phone.</li>
+  </li>
+  <li>Open the <b>26Home Icons</b> page once. Then open <b>Filza</b> and go to <code>/var/mobile/Library/Preferences/</code>. Look for <code>com.ios26iconpack.26homefetcher.plist</code>. If the file is there, open it and check:
+    <ul>
+      <li><code>version</code> must be <b>1.1.3</b>.</li>
+      <li><code>app</code> is the bundle ID of the app that opened the page. In Settings it is <code>com.apple.Preferences</code>.</li>
+      <li><code>loaded</code> = <code>1</code>, <code>pageOpened</code> = <code>1</code>, <code>buttonAdded</code> = <code>1</code>.</li>
+      <li><code>lastFetch</code> is empty before the first fetch. After a fetch it shows the result text.</li>
+    </ul>
+  </li>
+  <li>If the entry still does not show, send me a report below. Type the name of your Preferences app, its bundle ID if you know it, and what you see in the files above.</li>
+</ol>
+
+<h2>How the button works</h2>
+<ol>
+  <li>Open Settings, or your Preferences app. Tap <b>26Home Icons</b>.</li>
+  <li>Tap <b>Fetch Missing Icons (Online)</b>, then tap <b>Fetch</b>. Wait. The button checks the installed apps and fetches icons for up to 60 apps per run:
+    <ul>
+      <li>Apple system apps and system services are skipped.</li>
+      <li>Apps in 26Home's own exception list are skipped.</li>
+      <li>Apps that already have all four files (<code>Light</code>, <code>Dark</code>, <code>ClearLight</code>, <code>ClearDark</code>) are skipped. If only some are missing, the app is fetched and only the missing files are written. Existing icons (official stock pack icons or custom ones) are never overwritten, with one exception: an old 1.1.0 set (Light and Dark only, same 256&times;256 PNG) is replaced with the new four-file pack set.</li>
+      <li>For the other apps it looks up the bundle ID on the App Store, downloads the 1024x1024 artwork and renders the four pack files (264, 264, 250 and 250 pixels).</li>
+    </ul>
+  </li>
+  <li>When it finishes, an alert shows how many apps got icons, how many were not found on the App Store, and how many failed. The add-on clears the 26Home icon caches, sends the 26Home notifications, and offers <b>Respring Now</b>.</li>
+</ol>
+<p>If the alert says <b>The 26Home SolidGlass folder was not found. Install 26Home first, then try again.</b>, install 26Home 1.1.7 and open its page once. If the alert says <b>Could not save icon files</b>, make the folder owner <code>mobile:mobile</code> (for example with SSH: <code>chown -R mobile:mobile "/var/jb/Library/Application Support/26Home/SolidGlass"</code>), then try again.</p>
+
+<h2>Remove the add-on</h2>
+<ul>
+  <li><b>1.0.5 or older:</b> use the steps in the red box at the top. In short: Sileo &rarr; Installed &rarr; <b>Remove</b>, or in Filza delete <code>/var/jb/Library/MobileSubstrate/DynamicLibraries/26HomeFetcher.dylib</code> and <code>26HomeFetcher.plist</code>. Then respring.</li>
+  <li><b>1.1.x:</b> Sileo &rarr; Installed &rarr; <b>Remove</b>, or in Filza delete <code>/var/jb/Library/PreferenceLoader/Preferences/26HomeIcons.plist</code> and <code>/var/jb/Library/PreferenceBundles/26HomeIconsPrefs.bundle</code>. Then respring.</li>
+</ul>
+
+<h2 id="report">Install error or page problem? Send it to me</h2>
+<p>Paste the error text from Filza or Terminal here. I will read it and fix the package. If Filza will not let you copy the text, type what you see.</p>
+<form method="post" action="https://26home-icons-23lacw.freebuff.site/api/report">
+  <label for="error">Error text or problem text (required)</label>
+  <textarea id="error" name="error" rows="7" maxlength="8000" required autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" placeholder="Paste the error text or type what you see"></textarea>
+  <label for="ios">iOS version (optional)</label>
+  <input id="ios" name="ios" type="text" maxlength="60" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="For example: 15.8.4">
+  <label for="device">Device (optional)</label>
+  <input id="device" name="device" type="text" maxlength="60" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="For example: iPhone 6s Plus">
+  <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+  <button type="submit">Send report</button>
+</form>
+<p class="hint">After you tap <b>Send report</b>, wait for the "Thanks" page. It shows that I got your report.</p>
+
+<h2>What was not tested on a real iPhone</h2>
+<p>1.1.3 was built and checked on Linux only. The icon code is the same as 1.1.2. On Linux I checked the repo files, the Add repo links, and the info and changelog pages that Sileo, Zebra and Cydia load. I did not check them in the apps on a phone. 1.1.0 and 1.1.1 were tested by TTG on an iPhone 6s Plus (iOS 15.8.4): the page opened, the fetch ran, and 26Home read the four files. Not yet checked on a phone: that 1.1.2 or 1.1.3 installs and works over 1.1.1; that the Add repo buttons open Sileo, Zebra and Cydia and add the repo; that the package page in each app shows the info and changelog; and that the 1.1.2 Clear and Tinted icons for 1.1.1.1 and Dig2China look good on the home screen.</p>
+
+<h2>Short links, files and SHA-256</h2>
+<p>Short links (they give version 1.1.3):<br>
+arm64: <a href="https://tinyurl.com/24mvhttn">tinyurl.com/24mvhttn</a> or <a href="https://clck.ru/3XnqpE">clck.ru/3XnqpE</a><br>
+arm: <a href="https://tinyurl.com/26dhv6rn">tinyurl.com/26dhv6rn</a> or <a href="https://clck.ru/3XnqpP">clck.ru/3XnqpP</a></p>
+<p class="hint">Old short links and old file names for 1.0.0 to 1.1.2 now also give 1.1.3.</p>
+<p><small>
+File (arm64): <code>26Home-MissingIcons_1.1.3_iphoneos-arm64.deb</code><br>
+SHA-256 (arm64): <code>1a725f227834d8a9dd45eda706f5923fd30640d79dd49c2bf855522f22eee37e</code><br>
+File (arm): <code>26Home-MissingIcons_1.1.3_iphoneos-arm.deb</code><br>
+SHA-256 (arm): <code>92fac2a88b56fca433979901a62d4f7ee2749c8902558c3acb3127dafa50fb25</code>
+</small></p>
+<script>
+(function () {
+  var REPO_URL = "https://thepeakvuguy.github.io/tweaks/";
+  if (REPO_URL.indexOf("__") === 0) return;
+  var sec = document.getElementById("repo-section");
+  if (!sec) return;
+  sec.style.display = "block";
+  document.getElementById("repo-url").textContent = REPO_URL;
+  document.getElementById("repo-sileo").href = "sileo://source/" + REPO_URL;
+  document.getElementById("repo-zebra").href = "zbra://sources/add/" + REPO_URL;
+  document.getElementById("repo-cydia").href = "cydia://url/https://cydia.saurik.com/api/share#?source=" + encodeURIComponent(REPO_URL);
+})();
+</script>
+</body>
+</html>
