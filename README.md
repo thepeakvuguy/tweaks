@@ -1,4 +1,4 @@
-# 26Home Icons repo
+# TTG's repo
 
 APT repo for 26Home Missing Icons.
 
