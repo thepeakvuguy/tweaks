@@ -19,10 +19,10 @@ SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
 Filename: debs/26Home-MissingIcons_1.1.4_iphoneos-arm64.deb
-Size: 41062
-MD5sum: 94db948e0671179606a79d755716f7f3
-SHA1: 990ac1253d672e13c242dc8295b776d67f3d847c
-SHA256: 57eb14b54a164cc0cd5ccaca87fadb9523bb62985f7d0b1d5d5b475a8578d7b1
+Size: 42108
+MD5sum: e43eff17e05e344c90fd2e947285a356
+SHA1: a8f0afa4a18019cce4e67c464d7490655a65914b
+SHA256: 0ed896ce8ba619f1e50a7b11028b74a1636c61e0d7eec95b73480330045de577
 Changelog: Version 1.1.4 (22 Dec 2026)
  - New Fetched Icons options on the 26Home Icons page: Disable All Fetched Icons, Disable Selected Fetched Icons (pick from a list), Enable All Fetched Icons and Delete Fetched Icons.
  - The tweak now remembers which icon files it added (manifest at /var/mobile/Library/26HomeIcons/manifest.tsv). Disable moves only those files to /var/mobile/Library/26HomeIcons/Disabled. Enable moves them back. Delete removes them for good. Stock pack icons and custom icons are never touched.
@@ -98,10 +98,10 @@ SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
 Filename: debs/26Home-MissingIcons_1.1.4_iphoneos-arm.deb
-Size: 41018
-MD5sum: 17dc116e9b14347be49bfa9183be20f5
-SHA1: 7e88c8c85b87f2e607615b8a962dea6e463b27c3
-SHA256: 7e89a2ccf24af53e5d5f5628076860d33172adbad852f415117e6d8c2d29a752
+Size: 42064
+MD5sum: 31c7fc64a228aa004b90c4809dccd77f
+SHA1: ca5bffd4775f93a5e2c55e7ce44187358c97347e
+SHA256: f71db15345066965c5dc706edd90015484da09649aa671d002d638bb0df9aab1
 Changelog: Version 1.1.4 (22 Dec 2026)
  - New Fetched Icons options on the 26Home Icons page: Disable All Fetched Icons, Disable Selected Fetched Icons (pick from a list), Enable All Fetched Icons and Delete Fetched Icons.
  - The tweak now remembers which icon files it added (manifest at /var/mobile/Library/26HomeIcons/manifest.tsv). Disable moves only those files to /var/mobile/Library/26HomeIcons/Disabled. Enable moves them back. Delete removes them for good. Stock pack icons and custom icons are never touched.
