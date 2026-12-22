@@ -45,7 +45,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Size",
-          "text": "171 KB"
+          "text": "172 KB"
         },
         {
           "class": "DepictionSeparatorView"
@@ -70,7 +70,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Fixed the Fetched Icons buttons. Disable All, Disable Selected, Enable All and Delete Fetched Icons now work for icons fetched by older versions (1.1.0 to 1.1.4). Before, the buttons said to fetch missing icons first when the icons were already on the phone.\n- The tweak now checks Light/Dark and ClearLight/ClearDark as separate pairs, so icons where 1.1.2 or 1.1.3 rewrote only the Clear files of 1.1.1 icons are found again.\n- A manifest left marked migrated but empty by 1.1.4 or 1.1.5 is checked again when the page opens or a button is tapped.\n- Fetch now also writes old Light/Dark files that this tweak wrote again, together with the Clear files, with the 1.1.5 built-in PNG encoder.\n- The Fetch result says that apps not on the App Store are normal for TrollStore and sideloaded apps.\n- Same icon renderer, iOS 16 encoder and 26Home dependency as 1.1.5."
+          "markdown": "- Fixed the Fetched Icons buttons. Disable All, Disable Selected, Enable All and Delete Fetched Icons now work for icons fetched by older versions (1.1.0 to 1.1.4). Before, the buttons said to fetch missing icons first when the icons were already on the phone.\n- The tweak now checks Light/Dark and ClearLight/ClearDark as separate pairs, so icons where 1.1.2 or 1.1.3 rewrote only the Clear files of 1.1.1 icons are found again.\n- A single file fetched for a stock-incomplete app (one 264x264 Light/Dark or one 250x250 ClearLight/ClearDark newer than the stock pack next to a stock file) is found too, because 1.1.1 to 1.1.4 wrote only the missing files for those apps.\n- A manifest left marked migrated but empty by 1.1.4 or 1.1.5 is checked again when the page opens or a button is tapped.\n- Fetch writes old Light and Dark files that this tweak wrote again once, together with the Clear files, with the 1.1.5 built-in PNG encoder, then marks them as current so later runs skip them.\n- The Fetch result says that apps not on the App Store are normal for TrollStore and sideloaded apps.\n- Same icon renderer, iOS 16 encoder and 26Home dependency as 1.1.5."
         },
         {
           "class": "DepictionHeaderView",

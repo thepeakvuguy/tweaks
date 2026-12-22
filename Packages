@@ -19,15 +19,16 @@ SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
 Filename: debs/26Home-MissingIcons_1.1.6_iphoneos-arm64.deb
-Size: 87082
-MD5sum: f439b1ff554dbb2e43e95cdb46a5b7fa
-SHA1: 1b720b295967ba2e445b6be694e2d35e73094d77
-SHA256: a8f3a7a2b5e80fc28698655167f7a8d94925869f3ac92ffd6c8b0ca290a45be2
+Size: 88028
+MD5sum: 773ffbf7ed19eee4f07576fed86bbbb0
+SHA1: 2bea951a3d9a519315fcddb6e8e24f6b6f7421b4
+SHA256: 134aafe2b780541ecae7ace1d49b4ddccd7f345405fcefd94abf16efbcbe27a9
 Changelog: Version 1.1.6 (22 Dec 2026)
  - Fixed the Fetched Icons buttons. Disable All, Disable Selected, Enable All and Delete Fetched Icons now work for icons fetched by older versions (1.1.0 to 1.1.4). Before, the buttons said to fetch missing icons first when the icons were already on the phone.
  - The tweak now checks Light/Dark and ClearLight/ClearDark as separate pairs, so icons where 1.1.2 or 1.1.3 rewrote only the Clear files of 1.1.1 icons are found again.
+ - A single file fetched for a stock-incomplete app (one 264x264 Light/Dark or one 250x250 ClearLight/ClearDark newer than the stock pack next to a stock file) is found too, because 1.1.1 to 1.1.4 wrote only the missing files for those apps.
  - A manifest left marked migrated but empty by 1.1.4 or 1.1.5 is checked again when the page opens or a button is tapped.
- - Fetch now also writes old Light/Dark files that this tweak wrote again, together with the Clear files, with the 1.1.5 built-in PNG encoder.
+ - Fetch writes old Light and Dark files that this tweak wrote again once, together with the Clear files, with the 1.1.5 built-in PNG encoder, then marks them as current so later runs skip them.
  - The Fetch result says that apps not on the App Store are normal for TrollStore and sideloaded apps.
  - Same icon renderer, iOS 16 encoder and 26Home dependency as 1.1.5.
  .
@@ -114,15 +115,16 @@ SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
 Filename: debs/26Home-MissingIcons_1.1.6_iphoneos-arm.deb
-Size: 87040
-MD5sum: 6eb8cd4712d30bb69c6bc2375b241029
-SHA1: 1e6722bc11839a70f26a4a99ddeccc80689c5d4e
-SHA256: 03a19bb13fce3c774ba7900c89cb5bf23557c408d4d40a21f76854e9bcc00eb1
+Size: 87984
+MD5sum: f85aa4c99646a0e58a4f0a1352789780
+SHA1: 98324279e75213697ce2d0767c75bad38bb35843
+SHA256: 6a891f75d1ad136dce650873a002a56bcc84b3e2bd0c9f9f40c118c3b10dc7bc
 Changelog: Version 1.1.6 (22 Dec 2026)
  - Fixed the Fetched Icons buttons. Disable All, Disable Selected, Enable All and Delete Fetched Icons now work for icons fetched by older versions (1.1.0 to 1.1.4). Before, the buttons said to fetch missing icons first when the icons were already on the phone.
  - The tweak now checks Light/Dark and ClearLight/ClearDark as separate pairs, so icons where 1.1.2 or 1.1.3 rewrote only the Clear files of 1.1.1 icons are found again.
+ - A single file fetched for a stock-incomplete app (one 264x264 Light/Dark or one 250x250 ClearLight/ClearDark newer than the stock pack next to a stock file) is found too, because 1.1.1 to 1.1.4 wrote only the missing files for those apps.
  - A manifest left marked migrated but empty by 1.1.4 or 1.1.5 is checked again when the page opens or a button is tapped.
- - Fetch now also writes old Light/Dark files that this tweak wrote again, together with the Clear files, with the 1.1.5 built-in PNG encoder.
+ - Fetch writes old Light and Dark files that this tweak wrote again once, together with the Clear files, with the 1.1.5 built-in PNG encoder, then marks them as current so later runs skip them.
  - The Fetch result says that apps not on the App Store are normal for TrollStore and sideloaded apps.
  - Same icon renderer, iOS 16 encoder and 26Home dependency as 1.1.5.
  .
