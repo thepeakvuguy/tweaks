@@ -1,16 +1,17 @@
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.2.3
+Version: 1.2.4
 Architecture: iphoneos-arm64
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
 Maintainer: 26Home Icons
 Author: 26Home Icons
-Installed-Size: 571
+Installed-Size: 619
 Description: Fetch missing 26Home SolidGlass icons from the App Store
  Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.
  Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices.
  Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
+ Dark icons (fixed in 1.2.4) use a dark tile with a white logo or the centre subject in its own colours for busy artwork, and keep simple backgrounds as before, like the stock SolidGlass Dark pack.
  The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
 Homepage: https://26home-icons-23lacw.freebuff.site/
 Icon: https://twea.k.vu/icons/com.ios26iconpack.26homefetcher.png
@@ -18,12 +19,19 @@ Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.2.3_iphoneos-arm64.deb
-Size: 310350
-MD5sum: 5ab69275aabab239b29bdcb7ff715bd5
-SHA1: fad0fdff5541a196e3cb35315ceca1da116774ca
-SHA256: ee63f853507f67242241c6b6e05d2f09000249fee2843bb14edac064fe3d3d90
-Changelog: Version 1.2.3 (23 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.2.4_iphoneos-arm64.deb
+Size: 327514
+MD5sum: 73f60183f5cab21a28eb0ea99b36bb1e
+SHA1: 5445f3b54700622695359e9d2e634a1b2664312b
+SHA256: afa97cbb1524a951b9419ffb08878df189a3f31ef190296d68fdcd8ad5b68888
+Changelog: Version 1.2.4 (23 Dec 2026)
+ - Fixed the Dark design for apps with busy, multi-colour artwork (Rocket League Sideswipe 2026 and 2022, 1.1.1.1, Among Us, Clash, Genshin Impact, PUBG, Minecraft and more). 1.2.3 sampled only the corner pixels, so the Dark icon kept the bright artwork with black patches or wedges.
+ - Dark now fits the colours around the border. One-colour and two-colour backgrounds render as before: the logo keeps its colours, or uses the background gradient. Busy art gets a dark tile with a white logo (1.1.1.1, Instagram), the centre subject in its own colours (Rocket League Sideswipe, PUBG), or the dominant background colour (Among Us, Clash, Genshin Impact). If none of these fits, the art is dimmed on a dark tile (Minecraft). The result matches the stock 26Home SolidGlass Dark pack.
+ - Fetch now rewrites the Dark file of every icon this tweak made with an older version, once. Only files listed in the tweak manifest are changed; stock pack Dark icons and custom icons stay. For a sideloaded app themed with an older version, tap Delete Fetched Icons, then theme the app again.
+ - Light, ClearLight and ClearDark are not changed. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes all 1.2.3 fixes.
+ .
+ **1.2.3** (23 Dec 2026)
+ .
  - Fixed the Theme Any App filter bar (No 26Home Icon, Sideloaded, All Apps): it now sits in the table header below the navigation bar, so it is fully visible and can be touched on iOS 15, 16, 17 and 18.
  - Fixed the wrong app icons in Theme Any App. Apps with a full 26Home icon set now show the same Light icon as the Disable Selected list. Other apps show the real installed app icon instead of a different or low-resolution image file from the app bundle.
  - Theme Any App now uses official App Store artwork for the preview and the new icons when the app is on the App Store, then the installed app icon, then a bundle file only as a last resort.
@@ -130,17 +138,18 @@ Changelog: Version 1.2.3 (23 Dec 2026)
 
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.2.3
+Version: 1.2.4
 Architecture: iphoneos-arm
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
 Maintainer: 26Home Icons
 Author: 26Home Icons
-Installed-Size: 571
+Installed-Size: 619
 Description: Fetch missing 26Home SolidGlass icons from the App Store
  Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.
  Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices.
  Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
+ Dark icons (fixed in 1.2.4) use a dark tile with a white logo or the centre subject in its own colours for busy artwork, and keep simple backgrounds as before, like the stock SolidGlass Dark pack.
  The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
 Homepage: https://26home-icons-23lacw.freebuff.site/
 Icon: https://twea.k.vu/icons/com.ios26iconpack.26homefetcher.png
@@ -148,12 +157,19 @@ Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.2.3_iphoneos-arm.deb
-Size: 310258
-MD5sum: dc1d070567bef6014d029db75a221cd2
-SHA1: 1d28ae493b4e74a1a8972e26c7ec57d27c310aee
-SHA256: 43adfcbd0c0ce093ad4f441b5fe4b9f64a6d9c2e4087593b00a4f584c3eb6e35
-Changelog: Version 1.2.3 (23 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.2.4_iphoneos-arm.deb
+Size: 327470
+MD5sum: e1ce13967978815e6008c4ee8c432c50
+SHA1: 5239a8ba3e6c4895a8dd04fcde19d62fc33e435c
+SHA256: ecfaa72d745da6bce14f26ec9f73dd06ab0ea605a04f7b3d1837bfd8524a1a43
+Changelog: Version 1.2.4 (23 Dec 2026)
+ - Fixed the Dark design for apps with busy, multi-colour artwork (Rocket League Sideswipe 2026 and 2022, 1.1.1.1, Among Us, Clash, Genshin Impact, PUBG, Minecraft and more). 1.2.3 sampled only the corner pixels, so the Dark icon kept the bright artwork with black patches or wedges.
+ - Dark now fits the colours around the border. One-colour and two-colour backgrounds render as before: the logo keeps its colours, or uses the background gradient. Busy art gets a dark tile with a white logo (1.1.1.1, Instagram), the centre subject in its own colours (Rocket League Sideswipe, PUBG), or the dominant background colour (Among Us, Clash, Genshin Impact). If none of these fits, the art is dimmed on a dark tile (Minecraft). The result matches the stock 26Home SolidGlass Dark pack.
+ - Fetch now rewrites the Dark file of every icon this tweak made with an older version, once. Only files listed in the tweak manifest are changed; stock pack Dark icons and custom icons stay. For a sideloaded app themed with an older version, tap Delete Fetched Icons, then theme the app again.
+ - Light, ClearLight and ClearDark are not changed. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes all 1.2.3 fixes.
+ .
+ **1.2.3** (23 Dec 2026)
+ .
  - Fixed the Theme Any App filter bar (No 26Home Icon, Sideloaded, All Apps): it now sits in the table header below the navigation bar, so it is fully visible and can be touched on iOS 15, 16, 17 and 18.
  - Fixed the wrong app icons in Theme Any App. Apps with a full 26Home icon set now show the same Light icon as the Disable Selected list. Other apps show the real installed app icon instead of a different or low-resolution image file from the app bundle.
  - Theme Any App now uses official App Store artwork for the preview and the new icons when the app is on the App Store, then the installed app icon, then a bundle file only as a last resort.
