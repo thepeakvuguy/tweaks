@@ -37,7 +37,7 @@
   <img src="icons/com.ios26iconpack.26homefetcher.png" alt="Package icon">
   <div>
     <h1>26Home Online Icon Fetcher</h1>
-    <p class="sub">Version 1.2.2 &middot; 22 Dec 2026 &middot; TTG&#x27;s repo</p>
+    <p class="sub">Version 1.2.3 &middot; 23 Dec 2026 &middot; TTG&#x27;s repo</p>
   </div>
 </header>
 <p>Fetch missing 26Home SolidGlass icons from the App Store.</p>
@@ -49,12 +49,12 @@
 <div class="card">
 <table>
   <tr><td>Package</td><td><code>com.ios26iconpack.26homefetcher</code></td></tr>
-  <tr><td>Version</td><td>1.2.2</td></tr>
-  <tr><td>Released</td><td>22 Dec 2026</td></tr>
+  <tr><td>Version</td><td>1.2.3</td></tr>
+  <tr><td>Released</td><td>23 Dec 2026</td></tr>
   <tr><td>Requires</td><td>26Home 1.1.7, PreferenceLoader, iOS 15</td></tr>
   <tr><td>Architectures</td><td>iphoneos-arm64 (rootless), iphoneos-arm (rootful)</td></tr>
   <tr><td>Section</td><td>Tweaks</td></tr>
-  <tr><td>Size</td><td>602 KB</td></tr>
+  <tr><td>Size</td><td>606 KB</td></tr>
   <tr><td>Author</td><td>26Home Icons</td></tr>
   <tr><td>Repo</td><td><code>https://twea.k.vu/</code></td></tr>
 </table>
@@ -68,6 +68,13 @@
 </ol>
 <p>Icons fetched by older versions (1.1.0 to 1.1.4) show up in <b>Fetched Icons</b> when the page opens. If you installed 1.1.1 before, tap <b>Fetch</b> again to refresh the Clear files that 1.1.1 wrote.</p>
 <h2>Changelog</h2>
+  <h3>1.2.3 <small>23 Dec 2026</small></h3>
+    <ul>
+      <li>Fixed the Theme Any App filter bar (No 26Home Icon, Sideloaded, All Apps): it now sits in the table header below the navigation bar, so it is fully visible and can be touched on iOS 15, 16, 17 and 18.</li>
+      <li>Fixed the wrong app icons in Theme Any App. Apps with a full 26Home icon set now show the same Light icon as the Disable Selected list. Other apps show the real installed app icon instead of a different or low-resolution image file from the app bundle.</li>
+      <li>Theme Any App now uses official App Store artwork for the preview and the new icons when the app is on the App Store, then the installed app icon, then a bundle file only as a last resort.</li>
+      <li>Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes all 1.2.2 fixes.</li>
+    </ul>
   <h3>1.2.2 <small>22 Dec 2026</small></h3>
     <ul>
       <li>Fixed the Settings page on iOS 15, 16, 17 and 18. 1.2.0 could fail to load with "symbol not found in flat namespace (_OBJC_CLASS_$_PSButtonCell)" because PSButtonCell is a cell type name, not a class.</li>

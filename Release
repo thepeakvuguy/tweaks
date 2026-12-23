@@ -6,22 +6,22 @@ Version: 1.0
 Architectures: iphoneos-arm64 iphoneos-arm
 Components: main
 Description: Missing icon fetcher for 26Home (SolidGlass pack)
-Date: Tue, 22 Dec 2026 23:45:27 +0000
+Date: Wed, 23 Dec 2026 00:09:11 +0000
 MD5Sum:
- 056d9131c76114d1864b3e69631ac7e6    20305 Packages
- 3aa0386628e5507d93eaba73e783bfc0     4218 Packages.gz
- 34e4977ec5565c2ce5f218fdeb872f58     4862 Packages.bz2
- bab9a6c794e0f744d1667f622242c32f   307902 debs/26Home-MissingIcons_1.2.2_iphoneos-arm64.deb
- c8fc3615cd1b04ccc5d9c60d08d99185   307856 debs/26Home-MissingIcons_1.2.2_iphoneos-arm.deb
+ 92ac6bb7c2dfd12bc84891afab13a893    21849 Packages
+ 5c03ab5c9bff128e65e0b47a8c977141     4433 Packages.gz
+ 3fecd4bac1df77af0070c7203abf84e3     5095 Packages.bz2
+ a711d3e2f80dddfe1a7cce52e317c34f   309936 debs/26Home-MissingIcons_1.2.3_iphoneos-arm64.deb
+ 2da034627024081c2801f22b895c9adc   309842 debs/26Home-MissingIcons_1.2.3_iphoneos-arm.deb
 SHA1:
- 09b2fc7f0be5486b5b75770ffea6953040bb4e45    20305 Packages
- 99ac2479f7571ba972d6ffe4dcd7e069c7ad1301     4218 Packages.gz
- 51c62bd3d09b92561cb93c58002192a4f689bfb7     4862 Packages.bz2
- dbbd98c39aa0979239af0ae8a29d2e550337ed78   307902 debs/26Home-MissingIcons_1.2.2_iphoneos-arm64.deb
- 2bf4c972ea82736c7ed99a0b324816d8c53317be   307856 debs/26Home-MissingIcons_1.2.2_iphoneos-arm.deb
+ b366913fa9adb85422c12535bef2ac207cc24410    21849 Packages
+ eaad627e69f5918481a6f7eeff13c1852ad140c3     4433 Packages.gz
+ f61bec2b8591af34751a39ccc34f293592d7e1b3     5095 Packages.bz2
+ a91c02c6ebdcf64751d52b8f10cf68bdf5e8d935   309936 debs/26Home-MissingIcons_1.2.3_iphoneos-arm64.deb
+ e8ff6e2b3ea568990161e2b80d9cd35db756a335   309842 debs/26Home-MissingIcons_1.2.3_iphoneos-arm.deb
 SHA256:
- b715155056db936840be09dd2ead1855455399f58d53094b780bb1c9d971f920    20305 Packages
- 500a2390aa05b2daa432ae5eb905dcab59d1f4fac0be17428f462b1a344dc6bf     4218 Packages.gz
- ffea695ba73b0b7c0525a202784672f879c666c09f4cb07ae44f8b322fc7a034     4862 Packages.bz2
- 457ad3169134db81ae82982f11e9fc8a3ee4bb67dcb553b37c25976b7f299d74   307902 debs/26Home-MissingIcons_1.2.2_iphoneos-arm64.deb
- 85bab09177943a8d4b667238dbcf4c4443aec8402974cb111b7a76fa86a40b16   307856 debs/26Home-MissingIcons_1.2.2_iphoneos-arm.deb
+ 112ffc44e5ef5fdca3120006d6e28e8a11da871907bbd1959b4b3a170b767b4e    21849 Packages
+ 35c8f7a7e394a5148b1931158ce5c2476c1cbcc02e51b9a58c20ed9c123c2ebc     4433 Packages.gz
+ a4fbfd50add25f8005f84f928b5000aed555f00432fb11c3e2544c195e698100     5095 Packages.bz2
+ 68c6487542f1452d1cde5e57a32f4c051b93a6a080a9ba2bf29bba612406403a   309936 debs/26Home-MissingIcons_1.2.3_iphoneos-arm64.deb
+ a3f0f40816633d3e8d459f073356283e3b86cfee2cbc177cbe9240fea508c1b1   309842 debs/26Home-MissingIcons_1.2.3_iphoneos-arm.deb

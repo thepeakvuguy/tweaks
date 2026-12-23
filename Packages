@@ -1,12 +1,12 @@
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm64
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
 Maintainer: 26Home Icons
 Author: 26Home Icons
-Installed-Size: 555
+Installed-Size: 571
 Description: Fetch missing 26Home SolidGlass icons from the App Store
  Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.
  Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices.
@@ -18,12 +18,19 @@ Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.2.2_iphoneos-arm64.deb
-Size: 307902
-MD5sum: bab9a6c794e0f744d1667f622242c32f
-SHA1: dbbd98c39aa0979239af0ae8a29d2e550337ed78
-SHA256: 457ad3169134db81ae82982f11e9fc8a3ee4bb67dcb553b37c25976b7f299d74
-Changelog: Version 1.2.2 (22 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.2.3_iphoneos-arm64.deb
+Size: 309936
+MD5sum: a711d3e2f80dddfe1a7cce52e317c34f
+SHA1: a91c02c6ebdcf64751d52b8f10cf68bdf5e8d935
+SHA256: 68c6487542f1452d1cde5e57a32f4c051b93a6a080a9ba2bf29bba612406403a
+Changelog: Version 1.2.3 (23 Dec 2026)
+ - Fixed the Theme Any App filter bar (No 26Home Icon, Sideloaded, All Apps): it now sits in the table header below the navigation bar, so it is fully visible and can be touched on iOS 15, 16, 17 and 18.
+ - Fixed the wrong app icons in Theme Any App. Apps with a full 26Home icon set now show the same Light icon as the Disable Selected list. Other apps show the real installed app icon instead of a different or low-resolution image file from the app bundle.
+ - Theme Any App now uses official App Store artwork for the preview and the new icons when the app is on the App Store, then the installed app icon, then a bundle file only as a last resort.
+ - Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes all 1.2.2 fixes.
+ .
+ **1.2.2** (22 Dec 2026)
+ .
  - Fixed the Settings page on iOS 15, 16, 17 and 18. 1.2.0 could fail to load with "symbol not found in flat namespace (_OBJC_CLASS_$_PSButtonCell)" because PSButtonCell is a cell type name, not a class.
  - The Fetch and Delete rows now use standard PSButtonCell rows with no custom cell class. The page controller sets the bold blue Fetch text and the red Delete text on the labels.
  - Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.1, 1.2.0 and 1.1.7.
@@ -123,13 +130,13 @@ Changelog: Version 1.2.2 (22 Dec 2026)
 
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
 Maintainer: 26Home Icons
 Author: 26Home Icons
-Installed-Size: 555
+Installed-Size: 571
 Description: Fetch missing 26Home SolidGlass icons from the App Store
  Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.
  Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices.
@@ -141,12 +148,19 @@ Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.2.2_iphoneos-arm.deb
-Size: 307856
-MD5sum: c8fc3615cd1b04ccc5d9c60d08d99185
-SHA1: 2bf4c972ea82736c7ed99a0b324816d8c53317be
-SHA256: 85bab09177943a8d4b667238dbcf4c4443aec8402974cb111b7a76fa86a40b16
-Changelog: Version 1.2.2 (22 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.2.3_iphoneos-arm.deb
+Size: 309842
+MD5sum: 2da034627024081c2801f22b895c9adc
+SHA1: e8ff6e2b3ea568990161e2b80d9cd35db756a335
+SHA256: a3f0f40816633d3e8d459f073356283e3b86cfee2cbc177cbe9240fea508c1b1
+Changelog: Version 1.2.3 (23 Dec 2026)
+ - Fixed the Theme Any App filter bar (No 26Home Icon, Sideloaded, All Apps): it now sits in the table header below the navigation bar, so it is fully visible and can be touched on iOS 15, 16, 17 and 18.
+ - Fixed the wrong app icons in Theme Any App. Apps with a full 26Home icon set now show the same Light icon as the Disable Selected list. Other apps show the real installed app icon instead of a different or low-resolution image file from the app bundle.
+ - Theme Any App now uses official App Store artwork for the preview and the new icons when the app is on the App Store, then the installed app icon, then a bundle file only as a last resort.
+ - Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes all 1.2.2 fixes.
+ .
+ **1.2.2** (22 Dec 2026)
+ .
  - Fixed the Settings page on iOS 15, 16, 17 and 18. 1.2.0 could fail to load with "symbol not found in flat namespace (_OBJC_CLASS_$_PSButtonCell)" because PSButtonCell is a cell type name, not a class.
  - The Fetch and Delete rows now use standard PSButtonCell rows with no custom cell class. The page controller sets the bold blue Fetch text and the red Delete text on the labels.
  - Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.1, 1.2.0 and 1.1.7.
