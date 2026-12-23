@@ -1,12 +1,12 @@
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.2.4
+Version: 1.2.5
 Architecture: iphoneos-arm64
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
 Maintainer: 26Home Icons
 Author: 26Home Icons
-Installed-Size: 619
+Installed-Size: 620
 Description: Fetch missing 26Home SolidGlass icons from the App Store
  Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.
  Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices.
@@ -19,12 +19,18 @@ Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.2.4_iphoneos-arm64.deb
-Size: 327800
-MD5sum: 2994a17ce9e132d1e911c58fd49662fc
-SHA1: 7923e56117f559c778885d90e053f18ae7140b74
-SHA256: 630aa3b03fa685a0c0f944e267f29c62f4c1eb1b68cc7aa584c13881e9bd169d
-Changelog: Version 1.2.4 (23 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.2.5_iphoneos-arm64.deb
+Size: 335342
+MD5sum: 5400e2407438b6f2c005b9fab34b589f
+SHA1: a5b39ef99b64ff3b5700b608d009c951a3584fd7
+SHA256: ecd9159bf21515a61b392a4a342c032a12d889bb2ff142a25edd338f291d3265
+Changelog: Version 1.2.5 (23 Dec 2026)
+ - Fetch crash recorder. If Fetch stops the Settings or Preferences app, the tweak writes a small report to /var/mobile/Library/26HomeIcons/last-crash.txt: the fetch step, the app being processed, the signal, the fault address and the offset inside the tweak bundle. The 26Home Icons page header shows it on the next open (FETCH STOPPED: ...) and the full text is in the status plist under lastCrash. Paste it in the report form on the guide site.
+ - Fetch now handles at most 20 apps per run, so each run stays short on older phones. The result alert says how many apps are still waiting; tap Fetch again for the next 20.
+ - Icons are rendered and saved by the same 1.2.4 code. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.4.
+ .
+ **1.2.4** (23 Dec 2026)
+ .
  - Fixed the Dark design for apps with busy, multi-colour artwork (Rocket League Sideswipe 2026 and 2022, 1.1.1.1, Among Us, Clash, Genshin Impact, PUBG, Minecraft and more). 1.2.3 sampled only the corner pixels, so the Dark icon kept the bright artwork with black patches or wedges.
  - Dark now fits the colours around the border. One-colour and two-colour backgrounds render as before: the logo keeps its colours, or uses the background gradient. Busy art gets a dark tile with a white logo (1.1.1.1, Instagram), the centre subject in its own colours (Rocket League Sideswipe, PUBG), or the dominant background colour (Among Us, Clash, Genshin Impact). If none of these fits, the art is dimmed on a dark tile (Minecraft). The result matches the stock 26Home SolidGlass Dark pack.
  - Fetch now rewrites the Dark file of every icon this tweak made with an older version, once. Only files listed in the tweak manifest are changed; stock pack Dark icons and custom icons stay. Apps that are not on the App Store are marked done too; for a sideloaded app themed with an older version, tap Delete Fetched Icons, then theme the app again.
@@ -138,13 +144,13 @@ Changelog: Version 1.2.4 (23 Dec 2026)
 
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.2.4
+Version: 1.2.5
 Architecture: iphoneos-arm
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
 Maintainer: 26Home Icons
 Author: 26Home Icons
-Installed-Size: 619
+Installed-Size: 620
 Description: Fetch missing 26Home SolidGlass icons from the App Store
  Adds a separate 26Home Icons page with a compact header (tweak icon, name, tagline, version and live icon counts), a Fetch Missing Icons (Online) button, a Theme Any App button for sideloaded apps, and buttons to manage the icons this tweak added: Disable All, Disable Selected, Enable All, Delete Fetched Icons and Respring Now.
  Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices.
@@ -157,12 +163,18 @@ Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.2.4_iphoneos-arm.deb
-Size: 327750
-MD5sum: ebfe9bf7b66c03cb6c7192ace418af22
-SHA1: 5d77b5f3f45859706f2deb0e86999cbd40a28986
-SHA256: 3de60648c3ed31e65a3fd89456a50e3387de0159489978d026d8f5e9c50dd91b
-Changelog: Version 1.2.4 (23 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.2.5_iphoneos-arm.deb
+Size: 335302
+MD5sum: cb873236370f4c230dfdedc622ca087b
+SHA1: 895dac2f72dc3b97c7c1c2d3caf06993a91c8160
+SHA256: f1bfc7ca8710722d0df75303b1b5c08bb317ca857446218715030fb9e14eff0a
+Changelog: Version 1.2.5 (23 Dec 2026)
+ - Fetch crash recorder. If Fetch stops the Settings or Preferences app, the tweak writes a small report to /var/mobile/Library/26HomeIcons/last-crash.txt: the fetch step, the app being processed, the signal, the fault address and the offset inside the tweak bundle. The 26Home Icons page header shows it on the next open (FETCH STOPPED: ...) and the full text is in the status plist under lastCrash. Paste it in the report form on the guide site.
+ - Fetch now handles at most 20 apps per run, so each run stays short on older phones. The result alert says how many apps are still waiting; tap Fetch again for the next 20.
+ - Icons are rendered and saved by the same 1.2.4 code. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.4.
+ .
+ **1.2.4** (23 Dec 2026)
+ .
  - Fixed the Dark design for apps with busy, multi-colour artwork (Rocket League Sideswipe 2026 and 2022, 1.1.1.1, Among Us, Clash, Genshin Impact, PUBG, Minecraft and more). 1.2.3 sampled only the corner pixels, so the Dark icon kept the bright artwork with black patches or wedges.
  - Dark now fits the colours around the border. One-colour and two-colour backgrounds render as before: the logo keeps its colours, or uses the background gradient. Busy art gets a dark tile with a white logo (1.1.1.1, Instagram), the centre subject in its own colours (Rocket League Sideswipe, PUBG), or the dominant background colour (Among Us, Clash, Genshin Impact). If none of these fits, the art is dimmed on a dark tile (Minecraft). The result matches the stock 26Home SolidGlass Dark pack.
  - Fetch now rewrites the Dark file of every icon this tweak made with an older version, once. Only files listed in the tweak manifest are changed; stock pack Dark icons and custom icons stay. Apps that are not on the App Store are marked done too; for a sideloaded app themed with an older version, tap Delete Fetched Icons, then theme the app again.

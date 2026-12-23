@@ -20,7 +20,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.2.4"
+          "text": "1.2.5"
         },
         {
           "class": "DepictionTableTextView",
@@ -45,14 +45,14 @@
         {
           "class": "DepictionTableTextView",
           "title": "Size",
-          "text": "641 KB"
+          "text": "655 KB"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**How to use**\n\n1. Install **26Home 1.1.7** first. The package manager blocks 26Home Icons until 26Home (com.ngkhoi.26home) is installed.\n2. Open **Settings** (or your Preferences app) and tap **26Home Icons**. The icon now shows on the Settings row, and the page header shows the version and live icon counts.\n3. Tap **Fetch Missing Icons (Online)**, then tap **Fetch**. Wait for the result.\n4. Tap **Respring Now**.\n\n**Theme Any App (sideloaded apps)**\n\n1. Tap **Theme Any App...** in the Theme Any App group. Pick an app (for example TrollLEDs). Use the filter (No 26Home Icon, Sideloaded, All Apps) or search if the list is long.\n2. Wait for the preview. The Before section shows the original app icon and its source size. The After section shows all four 26Home styles: Light, Dark, ClearLight and ClearDark.\n3. Turn a style off if you do not want it. Tap **Reject** to go back without saving, or **Apply** to save the styles that are on.\n4. Tap **Respring Now**. Existing 26Home icons are never overwritten; only missing files and files this tweak already owns are written. The themed icons are tracked in the same manifest, so Disable All, Disable Selected, Enable All and Delete Fetched Icons work for them too.\n\n**Fetched Icons**\n\n- **Disable All** moves all icons added by this tweak out of the SolidGlass folders.\n- **Disable Selected...** shows a list with app icons, A to Z sort, search, Select All and Select None; tap the icons to turn off, then tap Disable.\n- **Enable All** puts disabled icons back.\n- **Delete Fetched Icons** removes the fetched icon files for good. It is red and in its own group because it cannot be undone.\n\nRespring after a change with the new **Respring Now** button. Icons fetched by older versions (1.1.0 to 1.1.4) are found when the page opens, so Disable, Enable and Delete work for them too. If you installed 1.1.1 before, tap **Fetch** again to refresh the Clear files that 1.1.1 wrote.\n\n**iOS 16 and arm64e**\n\n1.2.4 works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. If Dark icons look like the bright art with black patches, update to 1.2.4, tap **Fetch** again (it rewrites the tweak's own old Dark files once) and tap **Respring Now**. For a sideloaded app themed with an older version, tap **Delete Fetched Icons**, then theme that app again. If the Theme Any App filter bar is hard to touch or the app icons look wrong, update to 1.2.4. If the Settings page fails to load on 1.2.0, or the Fetch and Delete rows look plain on 1.2.1, update to 1.2.4. If you fetch icons with an older version on iOS 16, update to 1.2.4, tap **Fetch** again, then tap **Respring Now**."
+          "markdown": "**How to use**\n\n1. Install **26Home 1.1.7** first. The package manager blocks 26Home Icons until 26Home (com.ngkhoi.26home) is installed.\n2. Open **Settings** (or your Preferences app) and tap **26Home Icons**. The icon now shows on the Settings row, and the page header shows the version and live icon counts.\n3. Tap **Fetch Missing Icons (Online)**, then tap **Fetch**. Wait for the result.\n4. Tap **Respring Now**.\n\n**Theme Any App (sideloaded apps)**\n\n1. Tap **Theme Any App...** in the Theme Any App group. Pick an app (for example TrollLEDs). Use the filter (No 26Home Icon, Sideloaded, All Apps) or search if the list is long.\n2. Wait for the preview. The Before section shows the original app icon and its source size. The After section shows all four 26Home styles: Light, Dark, ClearLight and ClearDark.\n3. Turn a style off if you do not want it. Tap **Reject** to go back without saving, or **Apply** to save the styles that are on.\n4. Tap **Respring Now**. Existing 26Home icons are never overwritten; only missing files and files this tweak already owns are written. The themed icons are tracked in the same manifest, so Disable All, Disable Selected, Enable All and Delete Fetched Icons work for them too.\n\n**Fetched Icons**\n\n- **Disable All** moves all icons added by this tweak out of the SolidGlass folders.\n- **Disable Selected...** shows a list with app icons, A to Z sort, search, Select All and Select None; tap the icons to turn off, then tap Disable.\n- **Enable All** puts disabled icons back.\n- **Delete Fetched Icons** removes the fetched icon files for good. It is red and in its own group because it cannot be undone.\n\nRespring after a change with the new **Respring Now** button. Icons fetched by older versions (1.1.0 to 1.1.4) are found when the page opens, so Disable, Enable and Delete work for them too. If you installed 1.1.1 before, tap **Fetch** again to refresh the Clear files that 1.1.1 wrote.\n\n**iOS 16 and arm64e**\n\n1.2.5 works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. If Fetch stops the Settings or Preferences app, open the 26Home Icons page again: the header shows the fetch step that stopped (FETCH STOPPED: ...) and the full text is in /var/mobile/Library/26HomeIcons/last-crash.txt and in the status plist under lastCrash. Paste it in the report form on the guide site. Fetch handles up to 20 apps per run; tap Fetch again while the alert says more apps are waiting. If Dark icons look like the bright art with black patches, update to 1.2.5, tap **Fetch** again (it rewrites the tweak's own old Dark files once) and tap **Respring Now**. For a sideloaded app themed with an older version, tap **Delete Fetched Icons**, then theme that app again. If the Theme Any App filter bar is hard to touch or the app icons look wrong, update to 1.2.5. If the Settings page fails to load on 1.2.0, or the Fetch and Delete rows look plain on 1.2.1, update to 1.2.5."
         },
         {
           "class": "DepictionMarkdownView",
@@ -64,6 +64,14 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "1.2.5  -  23 Dec 2026"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Fetch crash recorder. If Fetch stops the Settings or Preferences app, the tweak writes a small report to /var/mobile/Library/26HomeIcons/last-crash.txt: the fetch step, the app being processed, the signal, the fault address and the offset inside the tweak bundle. The 26Home Icons page header shows it on the next open (FETCH STOPPED: ...) and the full text is in the status plist under lastCrash. Paste it in the report form on the guide site.\n- Fetch now handles at most 20 apps per run, so each run stays short on older phones. The result alert says how many apps are still waiting; tap Fetch again for the next 20.\n- Icons are rendered and saved by the same 1.2.4 code. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.4."
+        },
         {
           "class": "DepictionHeaderView",
           "title": "1.2.4  -  23 Dec 2026"
