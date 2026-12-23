@@ -21,10 +21,10 @@ SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
 Filename: debs/26Home-MissingIcons_1.2.6_iphoneos-arm64.deb
-Size: 337190
-MD5sum: a01660e47c958b38bd0c3bdb26324985
-SHA1: 1a5ec13b98de5bd7fb8a7f765efd29a0ae450acc
-SHA256: 7a4c07a1b980175eca8087fecf31589a53191e05d3c03bb58766ca449515eb5e
+Size: 337188
+MD5sum: 17d4305a953122cb732c93e151bd93f0
+SHA1: 582c132c38511f286cc2b37292226903a9cb182c
+SHA256: 558c3243e9c1122225cd8a33d2f3049ef990a9ee12b6d74ceeff819c4bde34f8
 Changelog: Version 1.2.6 (23 Dec 2026)
  - Fetch crash fix for iPhone 6s and other older arm64 phones. A crash report sent from TTG's iPhone 6s Plus (iOS 15.8.4) was: fetch stopped: encode-light com.innersloth.dig2chinafree (signal 4), code=2 pc=0x10f8d68e8 bundle+0x168e8 lr=0x10f8d672c bundle+0x1672c. Signal 4 is SIGILL and bundle+0x168e8 is the PNG row-cost loop inside encode_rgba_png in the arm64 slice: zig built the arm64 slice for aarch64-macos with its default CPU apple-m1, so the compiler used the ARMv8.2 udot (dot product) instruction. The A9 CPU in iPhone 6s has no udot and stops the app with an illegal instruction. 1.2.4's arm64 slice has the same five udot words, so the 1.2.4 crash after Fetch started is the same cause.
  - The arm64 slice now builds for the ARMv8.0-A baseline (-mcpu=generic). llvm-objdump --mcpu=generic disassembles the arm64 slice and the build fails on any instruction outside the ARMv8.0-A baseline (udot/sdot, LSE atomics, CRC32, PAuth, crypto/PMULL and others) or any unknown word. tweak/verify_deb.py runs the same check for 1.2.6 and later. The arm64e slice is unchanged. Same icons, same 60-app limit, same crash recorder as 1.2.5. Not yet checked on a phone: whether Fetch now completes on an iPhone 6s. If it still stops, the page header shows FETCH STOPPED: ... with the step.
@@ -171,10 +171,10 @@ SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
 Filename: debs/26Home-MissingIcons_1.2.6_iphoneos-arm.deb
-Size: 337140
-MD5sum: 9d4ec345f6b2db7a391377e73a8ea5ac
-SHA1: 795bac320776fce95e3b4438992a5ecf613c9e41
-SHA256: 51c06b47bf5368586f7b625affa95f0017b82fac6964e41c4516654808fea3ee
+Size: 337144
+MD5sum: 03eede91340bfca04a2faf92536b42f8
+SHA1: 597e7fb2d955cce4cc8723524ceef6e0f7cf6f69
+SHA256: a784f1f0211f33e1620eded81f6194385a713d46998e073015546bd22ad6cbaa
 Changelog: Version 1.2.6 (23 Dec 2026)
  - Fetch crash fix for iPhone 6s and other older arm64 phones. A crash report sent from TTG's iPhone 6s Plus (iOS 15.8.4) was: fetch stopped: encode-light com.innersloth.dig2chinafree (signal 4), code=2 pc=0x10f8d68e8 bundle+0x168e8 lr=0x10f8d672c bundle+0x1672c. Signal 4 is SIGILL and bundle+0x168e8 is the PNG row-cost loop inside encode_rgba_png in the arm64 slice: zig built the arm64 slice for aarch64-macos with its default CPU apple-m1, so the compiler used the ARMv8.2 udot (dot product) instruction. The A9 CPU in iPhone 6s has no udot and stops the app with an illegal instruction. 1.2.4's arm64 slice has the same five udot words, so the 1.2.4 crash after Fetch started is the same cause.
  - The arm64 slice now builds for the ARMv8.0-A baseline (-mcpu=generic). llvm-objdump --mcpu=generic disassembles the arm64 slice and the build fails on any instruction outside the ARMv8.0-A baseline (udot/sdot, LSE atomics, CRC32, PAuth, crypto/PMULL and others) or any unknown word. tweak/verify_deb.py runs the same check for 1.2.6 and later. The arm64e slice is unchanged. Same icons, same 60-app limit, same crash recorder as 1.2.5. Not yet checked on a phone: whether Fetch now completes on an iPhone 6s. If it still stops, the page header shows FETCH STOPPED: ... with the step.
