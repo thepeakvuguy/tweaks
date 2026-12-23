@@ -19,10 +19,10 @@ SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
 Filename: debs/26Home-MissingIcons_1.2.3_iphoneos-arm64.deb
-Size: 309936
-MD5sum: a711d3e2f80dddfe1a7cce52e317c34f
-SHA1: a91c02c6ebdcf64751d52b8f10cf68bdf5e8d935
-SHA256: 68c6487542f1452d1cde5e57a32f4c051b93a6a080a9ba2bf29bba612406403a
+Size: 310350
+MD5sum: 5ab69275aabab239b29bdcb7ff715bd5
+SHA1: fad0fdff5541a196e3cb35315ceca1da116774ca
+SHA256: ee63f853507f67242241c6b6e05d2f09000249fee2843bb14edac064fe3d3d90
 Changelog: Version 1.2.3 (23 Dec 2026)
  - Fixed the Theme Any App filter bar (No 26Home Icon, Sideloaded, All Apps): it now sits in the table header below the navigation bar, so it is fully visible and can be touched on iOS 15, 16, 17 and 18.
  - Fixed the wrong app icons in Theme Any App. Apps with a full 26Home icon set now show the same Light icon as the Disable Selected list. Other apps show the real installed app icon instead of a different or low-resolution image file from the app bundle.
@@ -149,10 +149,10 @@ SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
 Filename: debs/26Home-MissingIcons_1.2.3_iphoneos-arm.deb
-Size: 309842
-MD5sum: 2da034627024081c2801f22b895c9adc
-SHA1: e8ff6e2b3ea568990161e2b80d9cd35db756a335
-SHA256: a3f0f40816633d3e8d459f073356283e3b86cfee2cbc177cbe9240fea508c1b1
+Size: 310258
+MD5sum: dc1d070567bef6014d029db75a221cd2
+SHA1: 1d28ae493b4e74a1a8972e26c7ec57d27c310aee
+SHA256: 43adfcbd0c0ce093ad4f441b5fe4b9f64a6d9c2e4087593b00a4f584c3eb6e35
 Changelog: Version 1.2.3 (23 Dec 2026)
  - Fixed the Theme Any App filter bar (No 26Home Icon, Sideloaded, All Apps): it now sits in the table header below the navigation bar, so it is fully visible and can be touched on iOS 15, 16, 17 and 18.
  - Fixed the wrong app icons in Theme Any App. Apps with a full 26Home icon set now show the same Light icon as the Disable Selected list. Other apps show the real installed app icon instead of a different or low-resolution image file from the app bundle.
