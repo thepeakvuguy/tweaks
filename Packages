@@ -1,6 +1,6 @@
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.2.5
+Version: 1.2.6
 Architecture: iphoneos-arm64
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
@@ -12,6 +12,7 @@ Description: Fetch missing 26Home SolidGlass icons from the App Store
  Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices.
  Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
  Dark icons (fixed in 1.2.4) use a dark tile with a white logo or the centre subject in its own colours for busy artwork, and keep simple backgrounds as before, like the stock SolidGlass Dark pack.
+ 1.2.6 fixes the Fetch crash on iPhone 6s and other older arm64 phones (1.2.5 used an ARMv8.2 instruction that the A9 CPU cannot run).
  The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
 Homepage: https://26home-icons-23lacw.freebuff.site/
 Icon: https://twea.k.vu/icons/com.ios26iconpack.26homefetcher.png
@@ -19,12 +20,18 @@ Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.2.5_iphoneos-arm64.deb
-Size: 335908
-MD5sum: 191bafd9c6da76d6c6c570bc016e2593
-SHA1: 450ad40fdf3cb2977f3f3560bf2ba69b5849af0d
-SHA256: cdde21e4f10384d3a7ecc76122f8e29c6c30f8b10d27210c011633d94b7dc3a3
-Changelog: Version 1.2.5 (23 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.2.6_iphoneos-arm64.deb
+Size: 337190
+MD5sum: a01660e47c958b38bd0c3bdb26324985
+SHA1: 1a5ec13b98de5bd7fb8a7f765efd29a0ae450acc
+SHA256: 7a4c07a1b980175eca8087fecf31589a53191e05d3c03bb58766ca449515eb5e
+Changelog: Version 1.2.6 (23 Dec 2026)
+ - Fixed the Fetch crash on iPhone 6s and other older arm64 phones. A crash report sent from TTG's iPhone 6s Plus (iOS 15.8.4) was: fetch stopped: encode-light com.innersloth.dig2chinafree (signal 4), code=2 pc=0x10f8d68e8 bundle+0x168e8 lr=0x10f8d672c bundle+0x1672c. Signal 4 is SIGILL and bundle+0x168e8 is the PNG row-cost loop inside encode_rgba_png in the arm64 slice: zig built the arm64 slice for aarch64-macos with its default CPU apple-m1, so the compiler used the ARMv8.2 udot (dot product) instruction. The A9 CPU in iPhone 6s has no udot and stops the app with an illegal instruction.
+ - The arm64 slice now builds for the ARMv8.0-A baseline (-mcpu=generic), and the build fails if the arm64 slice contains an ARMv8.1+ instruction or an unknown instruction word. The arm64e slice is unchanged. Same icons, same 60-app limit, same crash recorder as 1.2.5.
+ - Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0 and 1.1.7.
+ .
+ **1.2.5** (23 Dec 2026)
+ .
  - Fetch crash recorder. A report in the Settings or Preferences app on 1.2.4 said the app crashes when Fetch gets past the loading alert. If Fetch stops the app, the tweak now writes a small report to /var/mobile/Library/26HomeIcons/last-crash.txt: the fetch step, the app being processed, the signal, the fault address and the offset inside the tweak bundle. The 26Home Icons page header shows it on the next open (FETCH STOPPED: ...) and the full text is in the status plist under lastCrash. Paste it in the report form on the guide site.
  - Icons are rendered and saved by the same 1.2.4 code and Fetch keeps the same 60-app limit. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.4.
  .
@@ -143,7 +150,7 @@ Changelog: Version 1.2.5 (23 Dec 2026)
 
 Package: com.ios26iconpack.26homefetcher
 Name: 26Home Online Icon Fetcher
-Version: 1.2.5
+Version: 1.2.6
 Architecture: iphoneos-arm
 Depends: preferenceloader, com.ngkhoi.26home (>= 1.1.0)
 Section: Tweaks
@@ -155,6 +162,7 @@ Description: Fetch missing 26Home SolidGlass icons from the App Store
  Fetch finds installed apps that have no icon in the 26Home SolidGlass pack, downloads the App Store artwork and saves four pack-style icons: Light and Dark (264x264), ClearLight and ClearDark (250x250). Theme Any App adds the same four styles to sideloaded apps such as TrollLEDs: pick an app, see the original icon and all four new styles, switch styles on or off, then tap Apply or Reject. Existing 26Home icons are never overwritten. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices.
  Clear and Tinted icons use the 1.1.2 renderer: a flat white glyph for clean logos, grey etched artwork for detailed illustrations such as Dig2China, clean white 1^4 numerals for 1.1.1.1 and whole-art shading for busy full-art icons.
  Dark icons (fixed in 1.2.4) use a dark tile with a white logo or the centre subject in its own colours for busy artwork, and keep simple backgrounds as before, like the stock SolidGlass Dark pack.
+ 1.2.6 fixes the Fetch crash on iPhone 6s and other older arm64 phones (1.2.5 used an ARMv8.2 instruction that the A9 CPU cannot run).
  The tweak keeps a manifest of the icon files it wrote. Disable and Delete only touch those files, never stock pack or custom icons. It depends on 26Home (com.ngkhoi.26home) 1.1.7 and a package manager will not install it without 26Home. It clears the 26Home icon cache after each change. No MobileSubstrate dylib and no hooks.
 Homepage: https://26home-icons-23lacw.freebuff.site/
 Icon: https://twea.k.vu/icons/com.ios26iconpack.26homefetcher.png
@@ -162,12 +170,18 @@ Depiction: https://twea.k.vu/depiction.html
 SileoDepiction: https://twea.k.vu/sileo-depiction.json
 Prefer-Native: Yes
 Header: https://twea.k.vu/header.png
-Filename: debs/26Home-MissingIcons_1.2.5_iphoneos-arm.deb
-Size: 335874
-MD5sum: 7c4bc70fe48790d9ffb2fc81f8608e3d
-SHA1: 4a150f58f8a985eda39c2ab68acd79df05ee5ca9
-SHA256: d80872a71e785e5a51664e1f3e03318c55a3b251a4d80a6350e9d0fca8137608
-Changelog: Version 1.2.5 (23 Dec 2026)
+Filename: debs/26Home-MissingIcons_1.2.6_iphoneos-arm.deb
+Size: 337140
+MD5sum: 9d4ec345f6b2db7a391377e73a8ea5ac
+SHA1: 795bac320776fce95e3b4438992a5ecf613c9e41
+SHA256: 51c06b47bf5368586f7b625affa95f0017b82fac6964e41c4516654808fea3ee
+Changelog: Version 1.2.6 (23 Dec 2026)
+ - Fixed the Fetch crash on iPhone 6s and other older arm64 phones. A crash report sent from TTG's iPhone 6s Plus (iOS 15.8.4) was: fetch stopped: encode-light com.innersloth.dig2chinafree (signal 4), code=2 pc=0x10f8d68e8 bundle+0x168e8 lr=0x10f8d672c bundle+0x1672c. Signal 4 is SIGILL and bundle+0x168e8 is the PNG row-cost loop inside encode_rgba_png in the arm64 slice: zig built the arm64 slice for aarch64-macos with its default CPU apple-m1, so the compiler used the ARMv8.2 udot (dot product) instruction. The A9 CPU in iPhone 6s has no udot and stops the app with an illegal instruction.
+ - The arm64 slice now builds for the ARMv8.0-A baseline (-mcpu=generic), and the build fails if the arm64 slice contains an ARMv8.1+ instruction or an unknown instruction word. The arm64e slice is unchanged. Same icons, same 60-app limit, same crash recorder as 1.2.5.
+ - Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0 and 1.1.7.
+ .
+ **1.2.5** (23 Dec 2026)
+ .
  - Fetch crash recorder. A report in the Settings or Preferences app on 1.2.4 said the app crashes when Fetch gets past the loading alert. If Fetch stops the app, the tweak now writes a small report to /var/mobile/Library/26HomeIcons/last-crash.txt: the fetch step, the app being processed, the signal, the fault address and the offset inside the tweak bundle. The 26Home Icons page header shows it on the next open (FETCH STOPPED: ...) and the full text is in the status plist under lastCrash. Paste it in the report form on the guide site.
  - Icons are rendered and saved by the same 1.2.4 code and Fetch keeps the same 60-app limit. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes everything from 1.2.4.
  .
