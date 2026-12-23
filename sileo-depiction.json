@@ -45,7 +45,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Size",
-          "text": "640 KB"
+          "text": "641 KB"
         },
         {
           "class": "DepictionSeparatorView"
@@ -70,7 +70,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Fixed the Dark design for apps with busy, multi-colour artwork (Rocket League Sideswipe 2026 and 2022, 1.1.1.1, Among Us, Clash, Genshin Impact, PUBG, Minecraft and more). 1.2.3 sampled only the corner pixels, so the Dark icon kept the bright artwork with black patches or wedges.\n- Dark now fits the colours around the border. One-colour and two-colour backgrounds render as before: the logo keeps its colours, or uses the background gradient. Busy art gets a dark tile with a white logo (1.1.1.1, Instagram), the centre subject in its own colours (Rocket League Sideswipe, PUBG), or the dominant background colour (Among Us, Clash, Genshin Impact). If none of these fits, the art is dimmed on a dark tile (Minecraft). The result matches the stock 26Home SolidGlass Dark pack.\n- Fetch now rewrites the Dark file of every icon this tweak made with an older version, once. Only files listed in the tweak manifest are changed; stock pack Dark icons and custom icons stay. For a sideloaded app themed with an older version, tap Delete Fetched Icons, then theme the app again.\n- Light, ClearLight and ClearDark are not changed. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes all 1.2.3 fixes."
+          "markdown": "- Fixed the Dark design for apps with busy, multi-colour artwork (Rocket League Sideswipe 2026 and 2022, 1.1.1.1, Among Us, Clash, Genshin Impact, PUBG, Minecraft and more). 1.2.3 sampled only the corner pixels, so the Dark icon kept the bright artwork with black patches or wedges.\n- Dark now fits the colours around the border. One-colour and two-colour backgrounds render as before: the logo keeps its colours, or uses the background gradient. Busy art gets a dark tile with a white logo (1.1.1.1, Instagram), the centre subject in its own colours (Rocket League Sideswipe, PUBG), or the dominant background colour (Among Us, Clash, Genshin Impact). If none of these fits, the art is dimmed on a dark tile (Minecraft). The result matches the stock 26Home SolidGlass Dark pack.\n- Fetch now rewrites the Dark file of every icon this tweak made with an older version, once. Only files listed in the tweak manifest are changed; stock pack Dark icons and custom icons stay. Apps that are not on the App Store are marked done too; for a sideloaded app themed with an older version, tap Delete Fetched Icons, then theme the app again.\n- Light, ClearLight and ClearDark are not changed. Works on iOS 15, 16, 17 and 18 on arm64 and arm64e devices. Includes all 1.2.3 fixes."
         },
         {
           "class": "DepictionHeaderView",
